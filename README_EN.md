@@ -12,21 +12,9 @@ Themes, color controls and a power menu for the **ANBERNIC RG DDS**. Install any
 
 Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Modules/releases). Each release includes SHA-256 checksums. GitHub’s automatic source archives are for developers.
 
-## Upgrade from the original packages
-
-These versions use a new signing key and new Android package names. Keep both KernelSU module IDs unchanged.
-
-| Module | Old Android package | New Android package | KernelSU ID |
-| --- | --- | --- | --- |
-| DDS-Themes 1.3.2 | `io.github.bestoko.ddsthemes` | `io.github.bestoko.dds.themes` | — |
-| DDS-Color 1.1.1 | `io.toko.ddscolor` | `io.github.bestoko.dds.color` | `dds_color` |
-| DDS-Power 1.3.3 | `io.github.bestoko.ddspower` | `io.github.bestoko.dds.power` | `dds_power` |
-
-1. **Themes** — Disable the old module, install the new APK, enable only the new entry and select RGCubeCS. Reboot, verify the theme, then uninstall the old APK.
-2. **Color and Power** — Install each ZIP over its existing module in KernelSU and reboot. Do not uninstall Color first, as that deletes the saved profile. Power installs its new menu at boot. Open Color WebUI once to install its new controller.
-3. Verify both screens, then remove only the old companion packages listed above via Android app settings or ADB. Do not remove the KernelSU modules.
-
 ## DDS-Themes
+
+`io.github.bestoko.dds.themes`
 
 Open **Handheld settings → Display → Theme** from the lower screen. Both screens refresh when you select stock light, stock dark or Cyberpunk. Cyberpunk replaces the former System option with a black, yellow and cyan palette, a circuit grid and solid controls.
 
@@ -46,11 +34,12 @@ Open **Handheld settings → Display → Theme** from the lower screen. Both scr
 </details>
 
 1. Install the APK and enable **DDS-Themes** in LSPosed or Vector.
-2. Select only **RGCubeCS** (`com.anbernic.control`) and reboot. Disable DDS Material first if you have the older module.
+2. Select only **RGCubeCS** (`com.anbernic.control`) and reboot.
 3. Disable the module and reboot to restore the original System option.
 
-
 ## DDS-Color
+
+KernelSU ID `dds_color`
 
 Use the landscape, color patches and grayscale ramp on top while adjusting RGB gain and saturation below. **Both displays share one profile.** Judge the result on the handheld because screenshots do not capture the physical color correction.
 
@@ -66,6 +55,8 @@ Use the landscape, color patches and grayscale ramp on top while adjusting RGB g
 
 ## DDS-Power
 
+`io.github.bestoko.dds.power` · KernelSU ID `dds_power`
+
 Install the ZIP in KernelSU and reboot. With the main user unlocked, lid open and both screens on, hold Power for **0.5 seconds**. Read the descriptions above and navigate below with the D-pad or sticks. A selects and B goes back. The module blocks power-key presses while the lid is closed.
 
 <p>
@@ -74,7 +65,7 @@ Install the ZIP in KernelSU and reboot. With the main user unlocked, lid open an
 </p>
 
 - Sleep is selected initially and takes effect immediately. Shutdown and restart open a confirmation screen with Confirm selected. The menu closes after 45 seconds.
-- The module takes exclusive control of the power key. Button combinations may behave differently. Disable other handlers first, including DDS Power 2.0 and the RG DDS ++ lid guard. Disable this module and reboot to restore stock behavior.
+- The module takes exclusive control of the power key. Button combinations may behave differently. Disable other power-key handlers first. Disable this module and reboot to restore stock behavior.
 - Advanced reboot targets depend on the firmware. **EDL may leave the screen black and require special recovery tools.** Menu previews and navigation were tested. Sleep, shutdown and advanced reboot targets were not individually verified.
 
 ## Related project
