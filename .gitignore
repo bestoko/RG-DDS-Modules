@@ -1,0 +1,11 @@
+out/
+*.apk
+*.idsig
+*.zip
+*.jar
+*.jks
+*.keystore
+*.so
+**/module/keys
+local.properties
+.env

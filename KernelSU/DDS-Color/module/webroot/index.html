@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>DDS Color</title>
+<style>
+*{box-sizing:border-box;touch-action:manipulation}
+body{margin:0;background:#111419;color:#eef1f6;font:15px system-ui;padding:12px 18px;user-select:none}
+button{font:inherit;color:inherit;background:#252b34;border:0;border-radius:11px;min-height:39px;padding:0 14px;white-space:nowrap}
+button:active,.active{background:#405269}button:focus-visible,input:focus-visible{outline:3px solid #ffcb73}
+header,footer,.line,.row{display:flex;gap:8px;align-items:center}
+header{height:44px;margin-bottom:8px}strong{font-size:20px;letter-spacing:.4px}
+i{display:inline-block;width:22px;height:22px;border-radius:50%;background:conic-gradient(#ff9982,#ffed92,#8deed9,#879aff,#ff9982)}
+small,#state{color:#a8b4c6;font-size:14px;margin-right:auto}
+#picture{height:calc(100dvh - 145px);min-height:145px;border-radius:15px;overflow:hidden;background:#222831}
+svg{display:block;width:100%;height:78%}
+#colors,#gray{display:flex;height:11%}b{flex:1}
+footer{height:66px;font:600 17px monospace;gap:18px}
+#hex{margin-left:auto}#sample{height:24px;width:38px;border-radius:6px}
+.line button{flex:1;padding:0 6px}
+.row{height:clamp(42px,11.7vh,64px);gap:12px}
+label{width:56px;font-weight:600}output{font:600 19px monospace;width:44px;text-align:center}
+input{margin:0;flex:1;min-width:40px;accent-color:var(--c);height:38px;touch-action:none}
+.row button{width:42px;font-size:20px;padding:0}
+#rows{margin:6px 0}.actions{margin-top:13px}.actions button{height:46px}
+.primary{background:#acf0cf;color:#12372b;font-weight:700}
+[hidden]{display:none!important}
+body.local #picture,body.local footer,body.local #single{display:none}
+body.lower #state,body.lower #dual,body.lower #single{display:none}
+body.lower header strong{margin-right:auto}
+@media(max-width:560px){body{padding:8px;font-size:13px}.row,footer,header{gap:4px}button{padding:0 6px}header{flex-wrap:wrap;height:auto}strong{font-size:16px}footer{font-size:13px}.line{flex-wrap:wrap}}
+#tip{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:#acf0cf;color:#12372b;padding:10px 18px;border-radius:12px;font-weight:600;pointer-events:none}
+dialog{background:#1c232d;color:#eef1f6;border:1px solid #414d5d;padding:24px;border-radius:20px;width:min(380px,95vw)}
+dialog::backdrop{background:#040810b8}dialog p{color:#b9c7d9;margin:12px 0 22px}
+</style>
+<header><i></i><strong>DDS Color</strong><span id="state">连接中…</span>
+<button id="chart">灰阶卡</button><button id="dual">连接下屏</button><button id="single">本屏调节</button><button id="quit" hidden>退出双屏</button></header>
+<main id="picture">
+<svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#305bb2"/><stop offset=".5" stop-color="#ff9991"/><stop offset="1" stop-color="#ffda85"/></linearGradient>
+<linearGradient id="sea" x2=".2" y2="1"><stop stop-color="#ffd195"/><stop offset=".4" stop-color="#48b9c5"/><stop offset="1" stop-color="#165980"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H800V170H0Z"/>
+<circle cx="492" cy="113" r="55" fill="#fff8d5"/>
+<path fill="#ac7395" d="M0 160L198 75 342 142 383 126 470 163 608 115 678 137 800 72V180H0Z"/>
+<path fill="#544d87" d="M0 128L127 95 191 120 224 112 369 167H0M562 168L700 105 800 96V177Z"/>
+<path fill="url(#sea)" d="M0 163H800V260H0Z"/>
+<path fill="#ffefbc" d="M421 166H564L464 170 545 174 446 178 519 182 472 186 508 190 481 195 493 189 450 185 496 181 430 177 488 173Z"/>
+<path fill="#20345d" d="M0 78L72 130 140 141 253 179H0M800 102L638 169 800 180Z"/>
+<path fill="#102e3a" d="M0 171Q110 179 268 260H0M800 176Q640 209 585 260H800"/>
+<g id="trees"></g>
+<path fill="#fff" d="M369 147V211H331ZM374 166L397 211H374Z"/><path fill="#ea492c" d="M325 214H402L389 224H340Z"/>
+<path fill="none" stroke="#322f51" stroke-width="3" d="M288 63q12 0 17 9 7-10 17-9M337 44q8 0 12 6 5-6 12-6"/>
+</svg>
+<div id="colors"></div><div id="gray"></div></main>
+<footer><span id="meters"></span><span id="hex"></span><span id="sample"></span></footer>
+<section id="controls" hidden><div class="line" id="presets"></div><div id="rows"></div><div class="line" id="levels"></div>
+<div class="line actions"><button id="reset">恢复默认</button><button id="undo">载入存档</button><button class="primary" id="save">保存配置</button></div></section>
+<div id="tip" hidden>再按一次 B 退出双屏</div>
+<dialog id="confirmExit"><strong>退出双屏调色？</strong><p>将关闭上屏预览和下屏控制，保留当前显示效果。</p>
+<div class="line"><button id="cancelExit">B　取消</button><button class="primary" id="acceptExit">A　退出</button></div></dialog>
+<script src="app.js"></script></html>
