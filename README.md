@@ -6,11 +6,25 @@
 
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
-| [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.3.1 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.3.1/DDS-Themes-v1.3.1.apk) |
-| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1/DDS-Color-v1.1.zip) |
-| [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.2 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.2/DDS-Power-v1.3.2.zip) |
+| [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.3.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.3.2/DDS-Themes-v1.3.2.apk) |
+| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.1/DDS-Color-v1.1.1.zip) |
+| [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.3 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.3/DDS-Power-v1.3.3.zip) |
 
 从 [Releases](https://github.com/bestoko/RG-DDS-Modules/releases) 下载上表中的 APK 或 ZIP。GitHub 自动生成的 Source code 压缩包不能直接安装。每个版本附带 SHA-256 校验文件。
+
+## 旧版迁移
+
+本次统一 Android 包名并启用新的签名密钥。两个 KernelSU 模块 ID 保持不变。
+
+| Module | Old Android package | New Android package | KernelSU ID |
+| --- | --- | --- | --- |
+| DDS-Themes 1.3.2 | `io.github.bestoko.ddsthemes` | `io.github.bestoko.dds.themes` | — |
+| DDS-Color 1.1.1 | `io.toko.ddscolor` | `io.github.bestoko.dds.color` | `dds_color` |
+| DDS-Power 1.3.3 | `io.github.bestoko.ddspower` | `io.github.bestoko.dds.power` | `dds_power` |
+
+1. **Themes**：停用旧模块，安装新 APK，只启用新条目并重新勾选 RGCubeCS。重启并验证主题后，卸载旧 APK。
+2. **Color 和 Power**：在 KernelSU 内直接覆盖安装对应 ZIP，再重启。请勿先卸载 Color，否则会删除调色存档。Power 开机会安装新菜单，Color 需要打开一次 WebUI 安装新控制器。
+3. 确认双屏正常后，通过系统应用管理或 ADB 仅卸载表中的旧配套应用，保留 KernelSU 模块。
 
 ## DDS-Themes
 
@@ -35,7 +49,6 @@
 2. 作用域只选 **RGCubeCS**（`com.anbernic.control`），然后重启掌机。旧版 DDS Material 用户请先停用旧模块。
 3. 若想恢复原来的跟随系统功能，请停用模块并重启。
 
-模块只对上表指定版本生效。1.3.1 沿用本地 Android Debug 签名。更换签名时需要先卸载旧 APK，再安装并重新启用。
 
 ## DDS-Color
 
@@ -47,7 +60,7 @@
 </p>
 
 1. 在 KernelSU 中安装 ZIP 并重启。安装脚本会检查机型和固件 V1.6.27。
-2. 打开模块 WebUI。首次打开会安装无桌面图标的下屏控制器 `io.toko.ddscolor`。下屏不可用时选「本屏调节」。
+2. 打开模块 WebUI。首次打开会安装无桌面图标的下屏控制器 `io.github.bestoko.dds.color`。下屏不可用时选「本屏调节」。
 3. 调节立即生效。点「保存配置」覆盖唯一存档，开机自动载入。下屏按两次 B 退出。
 4. 停用前建议点「恢复默认」，这会将存档覆盖为 RGB 255/255/255、饱和度 100%。卸载脚本会尝试恢复默认并移除存档和自动安装的控制器。
 

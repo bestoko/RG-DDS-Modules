@@ -1,6 +1,6 @@
 id=dds_color
-name=DDS Color · 双屏调色
-version=v1.1
-versionCode=110
+name=DDS-Color
+version=v1.1.1
+versionCode=111
 author=Toko
 description=RG DDS V1.6.27 | RGB 增益与饱和度 · 上屏预览 / 下屏调色 · 开机恢复

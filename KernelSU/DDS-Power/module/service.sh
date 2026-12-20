@@ -1,6 +1,6 @@
 #!/system/bin/sh
 cd "${0%/*}" || exit 1
-pkg=io.github.bestoko.ddspower
+pkg=io.github.bestoko.dds.power
 file=/data/user/0/$pkg/files/choice
 same_apk(){
  path=$(pm path --user 0 "$pkg" | head -1)

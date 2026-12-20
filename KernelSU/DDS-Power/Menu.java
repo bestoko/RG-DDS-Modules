@@ -1,4 +1,4 @@
-package io.github.bestoko.ddspower;
+package io.github.bestoko.dds.power;
 import android.app.*;
 import android.content.*;
 import android.view.*;

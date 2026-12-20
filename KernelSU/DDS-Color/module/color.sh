@@ -1,6 +1,6 @@
 #!/system/bin/sh
 D=/data/adb/dds_color
-P=io.toko.ddscolor
+P=io.github.bestoko.dds.color
 umask 077
 set -f
 case "$1" in
@@ -27,7 +27,7 @@ done
 [ "$4" -le 100 ] && { [ "$1" -ge 64 ] || [ "$2" -ge 64 ] || [ "$3" -ge 64 ]; } || exit 4
 case "$op" in
 panel)
- if ! dumpsys package "$P" | grep -q 'versionCode=110 '; then
+ if ! dumpsys package "$P" | grep -q 'versionCode=111 '; then
    apk="${0%/*}/panel.apk"
    cat "$apk" | pm install -r -S "$(wc -c < "$apk")" || exit 5
    touch "$D/installed"

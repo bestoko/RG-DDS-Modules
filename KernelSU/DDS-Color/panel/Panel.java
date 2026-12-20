@@ -1,4 +1,4 @@
-package io.toko.ddscolor;
+package io.github.bestoko.dds.color;
 import android.app.Activity;
 import android.os.Bundle;
 import android.content.Intent;

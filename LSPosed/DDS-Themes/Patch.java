@@ -1,4 +1,4 @@
-package io.github.bestoko.ddsthemes;
+package io.github.bestoko.dds.themes;
 
 import android.app.Application;
 import android.graphics.*;
@@ -248,6 +248,6 @@ public final class Patch implements IXposedHookLoadPackage {
                 if(active && (long)p.args[0]==0xffffffff00000000L) p.args[0]=0xffffeb0000000000L;
             }
         });
-        XposedBridge.log("DDS-Themes: 1.3.1 loaded for RGCubeCS 41");
+        XposedBridge.log("DDS-Themes: 1.3.2 loaded for RGCubeCS 41");
     }
 }
