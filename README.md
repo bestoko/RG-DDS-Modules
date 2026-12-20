@@ -16,22 +16,27 @@
 
 `io.github.bestoko.dds.themes`
 
-在下屏打开 **掌机设置 → 显示 → 主题设置**。选择「原厂明亮」「原厂暗黑」或「赛博朋克」后，两块屏幕一起刷新。第三档替代原来的「系统」，使用黑黄青配色、网格背景和纯色控件。
+从下屏打开 **掌机设置 → 显示 → 主题设置**。三列按钮可直接切换双屏主题，重启后保留选择。
 
-<p>
-  <img src="assets/themes-display.png" width="54%" alt="上屏主题选择与亮度">
-  <img src="assets/themes-panel.png" width="43%" alt="下屏性能控制中心">
-</p>
+**1.4.1 预览** · 主分支源码包含以下八款主题。上表中的 1.3.2 安装包包含原厂明亮、原厂暗黑和赛博朋克。[构建预览版](BUILD.md)。
 
-<details>
-<summary>风扇曲线与快捷设置</summary>
+以下均为 RG DDS 实机截图，由 [DDS Shot](https://github.com/bestoko/DDS-Shot) 使用冰川白外壳合成。点击图片查看 2048 × 2160 原图。
 
-<p>
-  <img src="assets/themes-fan.png" width="54%" alt="风扇曲线">
-  <img src="assets/themes-quick.png" width="43%" alt="快捷设置">
-</p>
+| 星空 · Starfield | 终末地 |
+| :---: | :---: |
+| [![星空 · Starfield](assets/themes/starfield.png)](assets/themes/starfield.png) | [![终末地](assets/themes/endfield.png)](assets/themes/endfield.png) |
 
-</details>
+| 女神异闻录 3 Reload · P3R | 女神异闻录 5 皇家版 · P5R |
+| :---: | :---: |
+| [![女神异闻录 3 Reload · P3R](assets/themes/p3r.png)](assets/themes/p3r.png) | [![女神异闻录 5 皇家版 · P5R](assets/themes/p5r.png)](assets/themes/p5r.png) |
+
+| 明日方舟 | 赛博朋克 |
+| :---: | :---: |
+| [![明日方舟](assets/themes/arknights.png)](assets/themes/arknights.png) | [![赛博朋克](assets/themes/cyberpunk.png)](assets/themes/cyberpunk.png) |
+
+| 原厂明亮 | 原厂暗黑 |
+| :---: | :---: |
+| [![原厂明亮](assets/themes/light.png)](assets/themes/light.png) | [![原厂暗黑](assets/themes/dark.png)](assets/themes/dark.png) |
 
 1. 安装 APK，在 LSPosed 或 Vector 中启用 **DDS-Themes**。
 2. 作用域只选 **RGCubeCS**（`com.anbernic.control`），然后重启掌机。

@@ -16,22 +16,27 @@ Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Module
 
 `io.github.bestoko.dds.themes`
 
-Open **Handheld settings → Display → Theme** from the lower screen. Both screens refresh when you select stock light, stock dark or Cyberpunk. Cyberpunk replaces the former System option with a black, yellow and cyan palette, a circuit grid and solid controls.
+Open **Handheld settings → Display → Theme** from the lower screen. The three-column picker applies the selected theme to both displays and remembers it after a restart.
 
-<p>
-  <img src="assets/themes-display.png" width="54%" alt="Theme picker and brightness">
-  <img src="assets/themes-panel.png" width="43%" alt="Performance dashboard">
-</p>
+**Version 1.4.1 preview** · The source on main includes eight themes. The v1.3.2 APK above includes Stock Light, Stock Dark and Cyberpunk. [Build the preview](BUILD.md#english).
 
-<details>
-<summary>Fan curve and quick settings</summary>
+Captured on an RG DDS using [DDS Shot](https://github.com/bestoko/DDS-Shot) with the Glacier White frame. Select an image for the full 2048 × 2160 capture.
 
-<p>
-  <img src="assets/themes-fan.png" width="54%" alt="Fan curve">
-  <img src="assets/themes-quick.png" width="43%" alt="Quick settings">
-</p>
+| Starfield | Endfield |
+| :---: | :---: |
+| [![Starfield](assets/themes/starfield.png)](assets/themes/starfield.png) | [![Endfield](assets/themes/endfield.png)](assets/themes/endfield.png) |
 
-</details>
+| P3R | P5R |
+| :---: | :---: |
+| [![P3R](assets/themes/p3r.png)](assets/themes/p3r.png) | [![P5R](assets/themes/p5r.png)](assets/themes/p5r.png) |
+
+| Arknights | Cyberpunk |
+| :---: | :---: |
+| [![Arknights](assets/themes/arknights.png)](assets/themes/arknights.png) | [![Cyberpunk](assets/themes/cyberpunk.png)](assets/themes/cyberpunk.png) |
+
+| Stock Light | Stock Dark |
+| :---: | :---: |
+| [![Stock Light](assets/themes/light.png)](assets/themes/light.png) | [![Stock Dark](assets/themes/dark.png)](assets/themes/dark.png) |
 
 1. Install the APK and enable **DDS-Themes** in LSPosed or Vector.
 2. Select only **RGCubeCS** (`com.anbernic.control`) and reboot.
