@@ -6,7 +6,7 @@
 
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
-| [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.3.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.3.2/DDS-Themes-v1.3.2.apk) |
+| [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.1 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.1/DDS-Themes-v1.4.1.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.1/DDS-Color-v1.1.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.3 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.3/DDS-Power-v1.3.3.zip) |
 
@@ -17,8 +17,6 @@
 `io.github.bestoko.dds.themes`
 
 从下屏打开 **掌机设置 → 显示 → 主题设置**。三列按钮可直接切换双屏主题，重启后保留选择。
-
-**1.4.1 预览** · 主分支源码包含以下八款主题。上表中的 1.3.2 安装包包含原厂明亮、原厂暗黑和赛博朋克。[构建预览版](BUILD.md)。
 
 以下均为 RG DDS 实机截图，由 [DDS Shot](https://github.com/bestoko/DDS-Shot) 使用冰川白外壳合成。点击图片查看 2048 × 2160 原图。
 

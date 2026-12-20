@@ -6,7 +6,7 @@ Themes, color controls and a power menu for the **ANBERNIC RG DDS**. Install any
 
 | Module | Framework | Target | Download |
 | --- | --- | --- | --- |
-| [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.3.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.3.2/DDS-Themes-v1.3.2.apk) |
+| [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.1 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.1/DDS-Themes-v1.4.1.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.1/DDS-Color-v1.1.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.3 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.3/DDS-Power-v1.3.3.zip) |
 
@@ -17,8 +17,6 @@ Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Module
 `io.github.bestoko.dds.themes`
 
 Open **Handheld settings → Display → Theme** from the lower screen. The three-column picker applies the selected theme to both displays and remembers it after a restart.
-
-**Version 1.4.1 preview** · The source on main includes eight themes. The v1.3.2 APK above includes Stock Light, Stock Dark and Cyberpunk. [Build the preview](BUILD.md#english).
 
 Captured on an RG DDS using [DDS Shot](https://github.com/bestoko/DDS-Shot) with the Glacier White frame. Select an image for the full 2048 × 2160 capture.
 
