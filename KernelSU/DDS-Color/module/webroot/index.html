@@ -31,13 +31,45 @@ body.lower header strong{margin-right:auto}
 dialog{background:#1c232d;color:#eef1f6;border:1px solid #414d5d;padding:24px;border-radius:20px;width:min(380px,95vw)}
 dialog::backdrop{background:#040810b8}dialog p{color:#b9c7d9;margin:12px 0 22px}
 button:focus,input:focus{outline:3px solid #ffcb73;outline-offset:1px}
-#hint{font-size:13px;color:#b7c8d7;margin-top:9px;text-align:center}
-html[lang=en] label{width:78px}body.lower button{padding-inline:7px}
-@media(max-height:510px){.row{height:10vh}.actions{margin-top:6px}.actions button{height:40px}}
+#hint{color:#9aa9be;font-size:13px;text-align:center}
+#toneName,.active{color:#abf4d2;background:#1d453b}
+#toneName{border-radius:8px;padding:6px 9px;font:600 14px system-ui}
+#stage{display:flex;gap:12px;height:calc(100dvh - 125px)}
+#picture{flex:1;min-width:0;height:100%}
+footer{height:54px}
+header button{padding-inline:11px}
+#guide{width:min(43%,345px);padding:4px 15px;border-radius:15px;background:#1b212a;overflow:auto}
+#guide{display:flex;flex-direction:column;justify-content:space-evenly}
+#guide div{padding:4px 0;border-top:1px solid #333b46;line-height:1.36;color:#dbe2ec;font-size:14px}
+#guide div:first-child{border:0}#guide div{flex:1;align-content:center}
+#guide span{font-weight:650;color:#acf0cf;margin-right:8px}
+body.focus{padding:0}
+.focus header,.focus footer,.local #stage{display:none}
+.focus #stage{height:100dvh}
+.focus #picture{border-radius:0}
+body.local{padding:6px 16px 8px;display:flex;flex-direction:column;min-height:445px;height:100dvh;--key:83px}
+.local header{height:42px;margin:0 0 4px}
+.local header button{min-height:34px;padding:0 12px;color:#c8d5e6;background:#202731}
+#controls{flex:1;display:grid;grid-template-rows:repeat(3,1fr) 4.32fr 1fr 1.24fr 20px;gap:3px}
+.group,.row{display:flex;align-items:center;gap:9px}
+.group>span,label{width:var(--key);font-weight:600;font-size:14px;color:#b6c4d7}
+.group .line{flex:1}
+.line{gap:6px}
+.group button{min-height:35px;font-size:15px;padding-inline:3px}
+#gamuts button.active{background:#263f64;color:#c2dcff}
+#rows{margin:1px 0 0;padding-top:3px;border-top:1px solid #2b3441;display:grid;grid-template-rows:repeat(4,1fr)}
+.row{height:auto}
+.row button{height:34px;min-height:0;width:38px;border-radius:10px;color:#c6d2e3;background:#20262f}
+.row output{color:var(--c);text-align:right}
+.row input{height:34px}
+#levels button{min-height:33px;font-size:14px}
+.actions{margin:2px 0 0;padding-top:6px;border-top:1px solid #2b3441;gap:10px}
+.actions button{height:100%;min-height:35px}
+@media(max-width:560px){body.local{--key:60px;padding-inline:7px}.group button{font-size:12px}.group .line{flex-wrap:nowrap}.group>span,label{font-size:12px}footer{flex-wrap:wrap}.group,.row{gap:4px}.local header{height:auto}}
 </style>
 <header><i></i><strong>DDS Color</strong><span id="state">连接中…</span>
-<button id="lang">EN</button><button id="chart">灰阶卡</button><button id="dual">连接下屏</button><button id="single">本屏调节</button><button id="quit" hidden>退出双屏</button></header>
-<main id="picture">
+<button id="lang">EN</button><button id="chart">灰阶卡</button><button id="help">帮助</button><button id="dual">连接下屏</button><button id="single">本屏调节</button><button id="quit" hidden>退出双屏</button></header>
+<div id="stage"><main id="picture">
 <svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice">
 <defs>
 <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#305bb2"/><stop offset=".5" stop-color="#ff9991"/><stop offset="1" stop-color="#ffda85"/></linearGradient>
@@ -55,9 +87,12 @@ html[lang=en] label{width:78px}body.lower button{padding-inline:7px}
 <path fill="#fff" d="M369 147V211H331ZM374 166L397 211H374Z"/><path fill="#ea492c" d="M325 214H402L389 224H340Z"/>
 <path fill="none" stroke="#322f51" stroke-width="3" d="M288 63q12 0 17 9 7-10 17-9M337 44q8 0 12 6 5-6 12-6"/>
 </svg>
-<div id="colors"></div><div id="gray"></div></main>
-<footer><span id="meters"></span><span id="hex"></span><span id="sample"></span></footer>
-<section id="controls" hidden><div class="line" id="presets"></div><div id="rows"></div><div class="line" id="levels"></div>
+<div id="colors"></div><div id="gray"></div></main><aside id="guide" hidden></aside></div>
+<footer><span id="toneName"></span><span id="meters"></span><span id="hex"></span><span id="sample"></span></footer>
+<section id="controls" hidden><div class="group"><span id="gamutLabel"></span><div class="line" id="gamuts"></div></div>
+<div class="group"><span id="toneLabel"></span><div class="line" id="tones"></div></div>
+<div class="group"><span id="presetLabel"></span><div class="line" id="presets"></div></div>
+<div id="rows"></div><div class="group"><span id="levelLabel"></span><div class="line" id="levels"></div></div>
 <div class="line actions"><button id="reset">恢复默认</button><button id="undo">载入存档</button><button class="primary" id="save">保存配置</button></div><div id="hint"></div></section>
 <div id="tip" hidden>再按一次 B 退出双屏</div>
 <dialog id="confirmExit"><strong>退出双屏调色？</strong><p>将关闭上屏预览和下屏控制，保留当前显示效果。</p>

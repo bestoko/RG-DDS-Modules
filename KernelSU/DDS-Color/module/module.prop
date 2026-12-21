@@ -1,6 +1,6 @@
 id=dds_color
 name=DDS-Color
-version=v1.1.2
-versionCode=112
+version=v1.3.1
+versionCode=131
 author=Toko
-description=RG DDS V1.6.27 | 双屏调色 · 自动保存 / RGB and saturation controls with dual-screen preview and automatic restore.
+description=RG DDS V1.6.27 | Display P3 / sRGB · 自然 / 鲜艳 · 双屏调色 · 自动保存 / Natural and Vivid modes, RGB and saturation.

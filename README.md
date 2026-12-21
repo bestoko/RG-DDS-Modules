@@ -7,7 +7,7 @@
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.1 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.1/DDS-Themes-v1.4.1.apk) |
-| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.2 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.2/DDS-Color-v1.1.2.zip) |
+| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 
 从 [Releases](https://github.com/bestoko/RG-DDS-Modules/releases) 下载上表中的 APK 或 ZIP。GitHub 自动生成的 Source code 压缩包不能直接安装。每个版本附带 SHA-256 校验文件。
@@ -42,19 +42,21 @@
 
 ## DDS-Color
 
-KernelSU ID `dds_color`
+下载 [DDS-Color v1.3.1](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) · [安装与使用说明](KernelSU/DDS-Color/README.md)
 
-用上屏的风景、色块和灰阶作参考，在下屏调节 RGB 增益与饱和度。**两屏共用一组参数**。截图能展示控制界面，实际颜色请看掌机屏幕。
+**上屏看效果，下屏调参数。** 两屏共用一套配置。先试 **sRGB ＋ 自然 ＋ 强冷 ＋ 100%**。如果白色偏蓝，改用轻冷或中性。按 Y 打开帮助，调色时仍可看到参考图。点上屏图片可进入或退出全屏。
 
-<p>
-  <img src="assets/color-preview.png" width="54%" alt="上屏调色参考图">
-  <img src="assets/color-controls.png" width="43%" alt="下屏 RGB 和饱和度">
-</p>
+| 双屏实时预览 | 边看帮助边调色 |
+| --- | --- |
+| [![DDS-Color 双屏控制](assets/color-zh.png)](assets/color-zh.png) | [![帮助侧栏和实时预览](assets/color-help-zh.png)](assets/color-help-zh.png) |
 
-1. 在 KernelSU 中安装 ZIP 并重启。安装脚本会检查机型和固件 V1.6.27。
-2. 打开模块 WebUI。首次打开会安装无桌面图标的下屏控制器 `io.github.bestoko.dds.color`。下屏不可用时选「本屏调节」。
-3. 调节即时生效并自动保存，开机恢复。点 EN / 中文切换语言，语言和参考图选择也会保留。「还原本次」恢复打开时的配置。方向键上下移动、左右调节，A 选择。双按 B 退出，或按 X 后按 A 确认退出。
-4. 停用前建议点「恢复默认」，这会将存档覆盖为 RGB 255/255/255、饱和度 100%。卸载脚本会尝试恢复默认并移除存档和自动安装的控制器。
+画面由 [DDS Shot](https://github.com/bestoko/DDS-Shot) 在 RG DDS 上拍摄，使用冰川白外壳。截图展示操作界面，实际色彩请看掌机。
+
+**实机研究 · V1.6.27 / SDR**
+
+- 在这台机器上，系统鲜艳模式的饱和度增益为 **1.5 倍**，自然模式为 **1.0 倍**。下屏的饱和度滑块独立调节。设为 100% 会保留当前模式的效果。
+- 两块屏的高通 QDCM 色彩配置文件均包含 P3、sRGB、Native 和 HDR。我们核对了系统合成器和高通驱动，切换 P3 与 sRGB 时，两屏的硬件色域查找表都会改变。模块无需改写厂商文件。
+- 两种色域的 Gamma 查找表相同。v1.3.1 未提供 Gamma 调节，也未用色度计验证面板的实际 Gamma。
 
 ## DDS-Power
 

@@ -7,7 +7,7 @@ Themes, color controls and a power menu for the **ANBERNIC RG DDS**. Install any
 | Module | Framework | Target | Download |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.1 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.1/DDS-Themes-v1.4.1.apk) |
-| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.2 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.2/DDS-Color-v1.1.2.zip) |
+| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 
 Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Modules/releases). Each release includes SHA-256 checksums. GitHub’s automatic source archives are for developers.
@@ -42,19 +42,21 @@ Captured on an RG DDS using [DDS Shot](https://github.com/bestoko/DDS-Shot) with
 
 ## DDS-Color
 
-KernelSU ID `dds_color`
+[Download DDS-Color v1.3.1](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) · [Installation and controls](KernelSU/DDS-Color/README_EN.md)
 
-Use the landscape, color patches and grayscale ramp on top while adjusting RGB gain and saturation below. **Both displays share one profile.** Judge the result on the handheld because screenshots do not capture the physical color correction.
+**Preview on top and adjust below.** Both screens share one profile. Try **sRGB + Natural + Icy + 100%**. If whites look too blue, try Cool or Neutral. Press Y to read tips while adjusting. Tap the upper image to enter or leave full view.
 
-<p>
-  <img src="assets/color-preview.png" width="54%" alt="Reference image">
-  <img src="assets/color-controls.png" width="43%" alt="RGB and saturation controls">
-</p>
+| Live preview | Help alongside the preview |
+| --- | --- |
+| [![DDS-Color controls](assets/color-en.png)](assets/color-en.png) | [![Help with live preview](assets/color-help-en.png)](assets/color-help-en.png) |
 
-1. Install the ZIP in KernelSU and reboot. The installer checks the device and firmware V1.6.27.
-2. Open the module WebUI. The first launch installs a companion without a launcher icon (`io.github.bestoko.dds.color`). Use Local for single-screen controls.
-3. Adjustments apply immediately, save automatically and return at boot. The EN / 中文 switch and reference image selection persist too. Undo session restores the values from when you opened the panel. Move up/down, adjust left/right and press A to select. Press B twice to exit or X then A to confirm.
-4. Before disabling, use Reset to overwrite the profile with RGB 255/255/255 and 100% saturation. The uninstall script attempts to restore defaults and remove the profile and auto-installed companion.
+Captured on an RG DDS with [DDS Shot](https://github.com/bestoko/DDS-Shot) and its Glacier White frame. Screenshots show the interface. Judge the colors on the handheld.
+
+**Findings on V1.6.27 in SDR**
+
+- On our unit, Vivid sets the system saturation multiplier to **1.5×** and Natural sets it to **1.0×**. The separate saturation slider leaves the selected mode unchanged at 100%.
+- Qualcomm QDCM profiles for both panels include P3, sRGB, Native and HDR. We checked SurfaceFlinger and the Qualcomm driver. Switching between Display P3 and sRGB changed the hardware gamut tables on both displays. The module leaves the vendor files intact.
+- Both gamuts used identical gamma tables. v1.3.1 has no gamma control. We have not measured the panels’ actual gamma with a colorimeter.
 
 ## DDS-Power
 

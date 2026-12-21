@@ -49,7 +49,7 @@ public class Panel extends Activity {
   w.addJavascriptInterface(new Object(){
    int seq; java.util.ArrayDeque<String> events=new java.util.ArrayDeque<>();
    @JavascriptInterface public void send(String msg)throws Exception{
-    if(!msg.matches("(apply|save|chart|exit|restore|zh|en) [0-9 ]{7,15}"))return;
+    if(!msg.matches("(apply|save|chart|help|exit|restore|zh|en) [0-9 ]{7,15} [012] [01]"))return;
     events.add(token+" "+(++seq)+" "+msg);if(events.size()>12)events.removeFirst();
     File t=new File(getFilesDir(),"tmp");
     try(FileOutputStream f=new FileOutputStream(t)){f.write(String.join("\n",events).getBytes("UTF-8"));}
@@ -59,7 +59,10 @@ public class Panel extends Activity {
   },"Panel");
   String lang="en".equals(i.getStringExtra("lang"))?"en":"zh";
   int chart="1".equals(i.getStringExtra("chart"))?1:0;
-  w.loadUrl("file:///android_asset/index.html?lang="+lang+"&chart="+chart+"#"+rgb);
+  String tone=i.getStringExtra("tone");
+  if(tone==null||!tone.matches("[012]"))tone="2";
+  int gamut="1".equals(i.getStringExtra("gamut"))?1:0;
+  w.loadUrl("file:///android_asset/index.html?gamut="+gamut+"&tone="+tone+"&lang="+lang+"&chart="+chart+"#"+rgb);
  }
  private void key(String name){if(w!=null)w.evaluateJavascript("pad('"+name+"')",null);}
  int stick;
@@ -75,6 +78,7 @@ public class Panel extends Activity {
   int k=e.getKeyCode();
   String name;
   if(k==KeyEvent.KEYCODE_BUTTON_B||k==KeyEvent.KEYCODE_BACK)name="B";
+  else if(k==KeyEvent.KEYCODE_BUTTON_Y)name="Y";
   else if(k==KeyEvent.KEYCODE_BUTTON_X)name="X";
   else if(k==KeyEvent.KEYCODE_BUTTON_A)name="A";
   else if(k>=19&&k<=22){
