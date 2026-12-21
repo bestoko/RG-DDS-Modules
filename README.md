@@ -7,8 +7,8 @@
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.1 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.1/DDS-Themes-v1.4.1.apk) |
-| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.1/DDS-Color-v1.1.1.zip) |
-| [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.3 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.3/DDS-Power-v1.3.3.zip) |
+| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.2 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.2/DDS-Color-v1.1.2.zip) |
+| [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 
 从 [Releases](https://github.com/bestoko/RG-DDS-Modules/releases) 下载上表中的 APK 或 ZIP。GitHub 自动生成的 Source code 压缩包不能直接安装。每个版本附带 SHA-256 校验文件。
 
@@ -53,7 +53,7 @@ KernelSU ID `dds_color`
 
 1. 在 KernelSU 中安装 ZIP 并重启。安装脚本会检查机型和固件 V1.6.27。
 2. 打开模块 WebUI。首次打开会安装无桌面图标的下屏控制器 `io.github.bestoko.dds.color`。下屏不可用时选「本屏调节」。
-3. 调节立即生效。点「保存配置」覆盖唯一存档，开机自动载入。下屏按两次 B 退出。
+3. 调节即时生效并自动保存，开机恢复。点 EN / 中文切换语言，语言和参考图选择也会保留。「还原本次」恢复打开时的配置。方向键上下移动、左右调节，A 选择。双按 B 退出，或按 X 后按 A 确认退出。
 4. 停用前建议点「恢复默认」，这会将存档覆盖为 RGB 255/255/255、饱和度 100%。卸载脚本会尝试恢复默认并移除存档和自动安装的控制器。
 
 ## DDS-Power
@@ -67,7 +67,8 @@ KernelSU ID `dds_color`
   <img src="assets/power-menu.png" width="43%" alt="下屏电源菜单">
 </p>
 
-- 默认选中休眠，选择后立即执行。关机和重启会进入确认页，默认选中确认。菜单在 45 秒后关闭。
+- 默认选中休眠，选择后立即执行。关机和重启会进入确认页，默认选中确认。在模块 WebUI 可选 15、30 或 45 秒后关闭，默认 45 秒，选择后自动保存。
+- 菜单和 WebUI 跟随系统语言，中文系统显示中文，其他语言显示英文。WebUI 可安全预览双屏菜单，不执行电源操作。主菜单或 WebUI 双按 B 或按 X 退出，子页面按 B 返回。
 - 模块会独占电源键，组合键行为可能变化。请先停用其他接管电源键的功能。停用本模块并重启可恢复系统行为。
 - 高级重启目标取决于固件。**EDL 可能导致持续黑屏并需要专用工具恢复。** 已验证菜单预览与按键导航，未逐项实测关机、休眠和高级重启。
 

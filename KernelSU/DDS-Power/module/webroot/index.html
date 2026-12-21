@@ -1,0 +1,84 @@
+<!doctype html>
+<html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DDS Power</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171b2c;color:#fafbff;font:16px system-ui}
+main{max-width:820px;margin:auto;padding:4vh 5vw}header,section,footer{display:flex;align-items:center;gap:14px}
+header{justify-content:space-between}h1{font-size:24px;margin:0}article{background:#272d44;border:1px solid #414966;border-radius:20px;padding:20px;margin:18px 0}
+h2{font-size:17px;margin:0 0 5px}p,footer{color:#c7cee4;font-size:14px;margin:6px 0 16px}
+button{font:600 16px system-ui;color:inherit;border:0;background:#414967;border-radius:12px;flex:1;padding:13px}
+button.on,#preview{background:#9beadf;color:#102e36}button:focus{outline:3px solid #ffcb73;outline-offset:3px}
+#state{color:#9beadf}footer{margin:18px 0;flex-wrap:wrap}#tip{color:#ffcb73}
+</style>
+<main><header><h1>DDS Power</h1><span id="state"></span></header>
+<article><h2 id="title"></h2><p id="desc"></p><section id="times"></section></article>
+<section><button id="preview"></button><button id="exit"></button></section>
+<footer id="hint"></footer><div id="tip"></div></main>
+<script>
+const $=id=>document.getElementById(id),zh=navigator.language.toLowerCase().startsWith('zh'),t=(a,b)=>zh?a:b;
+document.documentElement.lang=zh?'zh':'en';
+let seq=0,until=0,cmds=Promise.resolve();
+function run(args){
+ const job=cmds.then(()=>new Promise((resolve,reject)=>{
+  const cb='power_'+(++seq);
+  window[cb]=(code,out)=>{delete window[cb];code?reject(Error(code)):resolve(out.trim())};
+  ksu.exec('sh /data/adb/modules/dds_power/service.sh '+args,'{}',cb)
+ }));
+ cmds=job.catch(()=>{$('state').textContent=t('操作失败','Action failed')});return job;
+}
+$('title').textContent=t('菜单自动关闭时间','Menu timeout');
+$('desc').textContent=t('长按电源键 0.5 秒打开菜单。预览不会执行电源操作。','Hold Power for 0.5 s to open the menu. Preview does not trigger power actions.');
+$('hint').textContent=t('方向键 移动　 A 选择　 双按 B / X 退出','D-pad   Move     A   Select     B twice / X   Exit');
+$('preview').textContent=t('预览双屏菜单','Preview menu');
+$('exit').textContent=t('退出','Exit');
+function select(n){
+ for(const b of $('times').children){b.classList.toggle('on',b.value===n);b.setAttribute('aria-pressed',b.value===n)}
+ $('state').textContent=t('已保存','Saved')
+}
+for(const n of ['15','30','45']){
+ let b=document.createElement('button');b.textContent=n+t(' 秒',' s');b.value=n;
+ b.onclick=()=>run('set '+n).then(()=>select(n));$('times').append(b)
+}
+run('get').then(n=>{select(n);document.querySelector('.on')?.focus();remote()});
+$('preview').onclick=()=>run('preview');
+function exit(){session='';if(typeof ksu.exit==='function')ksu.exit();else run('back')}
+$('exit').onclick=exit;
+const all=[...document.querySelectorAll('button')];
+function pad(k){
+ if(k==='B'){
+  if(Date.now()<until)return exit();
+  until=Date.now()+2000;$('tip').textContent=t('再按一次 B 退出','Press B again to exit');
+  setTimeout(()=>{$('tip').textContent=''},2000);return
+ }
+ until=0;
+ let i=all.indexOf(document.activeElement);if(i<0)i=Math.max(0,all.indexOf(document.querySelector('.on')));
+ if(k==='X')exit();
+ else if(k==='A')all[i].click();
+ else all[({Up:[3,3,4,0,2],Down:[3,3,4,0,2],Left:[2,0,1,4,3],Right:[1,2,0,4,3]})[k][i]].focus()
+}
+let session='';
+async function remote(){
+ if(document.hidden||session)return;
+ const id=session=crypto.getRandomValues(new Uint32Array(3)).join('');
+ let last=0;
+ try{
+  await run('remote '+id);
+  while(session===id&&!document.hidden){
+   const data=await run('read');
+   for(const line of data.split('\n')){
+    const [token,no,key]=line.split(' ');
+    if(session===id&&token===id&&+no>last&&/^(Left|Right|Up|Down|A|B|X)$/.test(key)){
+     last=+no;pad(key)
+    }
+   }
+   await new Promise(resolve=>setTimeout(resolve,110))
+  }
+ }catch{if(session===id)session=''}
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)session='';else remote()});
+history.pushState({},'','#controls');
+window.onpopstate=()=>{
+ pad('B');
+ if(session)history.pushState({},'','#controls')
+};
+</script><script src="pad.js"></script></html>

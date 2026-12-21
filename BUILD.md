@@ -9,8 +9,8 @@
 | 命令 / Command | 额外依赖 / Additional requirements | 输出 / Output |
 | --- | --- | --- |
 | `./build.ps1 Themes` | Xposed API 82 (automatic download with SHA-256 check) | `LSPosed/DDS-Themes/DDS-Themes.apk` |
-| `./build.ps1 Color` | Python 3 | `KernelSU/DDS-Color/DDS-Color-v1.1.1.zip` |
-| `./build.ps1 Power` | ADB, RG DDS, WSL with clang and lld | `KernelSU/DDS-Power/DDS-Power-v1.3.3.zip` |
+| `./build.ps1 Color` | Python 3 | `KernelSU/DDS-Color/DDS-Color-v1.1.2.zip` |
+| `./build.ps1 Power` | ADB, RG DDS, WSL with clang and lld | `KernelSU/DDS-Power/DDS-Power-v1.3.4.zip` |
 
 Power 首次构建会通过 ADB 从已授权的 RG DDS 读取系统 libc.so 供链接使用。默认 WSL 发行版需安装 clang 和 lld。构建产物与发布包的校验值可能不同。
 

@@ -30,9 +30,13 @@ body.lower header strong{margin-right:auto}
 #tip{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:#acf0cf;color:#12372b;padding:10px 18px;border-radius:12px;font-weight:600;pointer-events:none}
 dialog{background:#1c232d;color:#eef1f6;border:1px solid #414d5d;padding:24px;border-radius:20px;width:min(380px,95vw)}
 dialog::backdrop{background:#040810b8}dialog p{color:#b9c7d9;margin:12px 0 22px}
+button:focus,input:focus{outline:3px solid #ffcb73;outline-offset:1px}
+#hint{font-size:13px;color:#b7c8d7;margin-top:9px;text-align:center}
+html[lang=en] label{width:78px}body.lower button{padding-inline:7px}
+@media(max-height:510px){.row{height:10vh}.actions{margin-top:6px}.actions button{height:40px}}
 </style>
 <header><i></i><strong>DDS Color</strong><span id="state">连接中…</span>
-<button id="chart">灰阶卡</button><button id="dual">连接下屏</button><button id="single">本屏调节</button><button id="quit" hidden>退出双屏</button></header>
+<button id="lang">EN</button><button id="chart">灰阶卡</button><button id="dual">连接下屏</button><button id="single">本屏调节</button><button id="quit" hidden>退出双屏</button></header>
 <main id="picture">
 <svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice">
 <defs>
@@ -54,8 +58,8 @@ dialog::backdrop{background:#040810b8}dialog p{color:#b9c7d9;margin:12px 0 22px}
 <div id="colors"></div><div id="gray"></div></main>
 <footer><span id="meters"></span><span id="hex"></span><span id="sample"></span></footer>
 <section id="controls" hidden><div class="line" id="presets"></div><div id="rows"></div><div class="line" id="levels"></div>
-<div class="line actions"><button id="reset">恢复默认</button><button id="undo">载入存档</button><button class="primary" id="save">保存配置</button></div></section>
+<div class="line actions"><button id="reset">恢复默认</button><button id="undo">载入存档</button><button class="primary" id="save">保存配置</button></div><div id="hint"></div></section>
 <div id="tip" hidden>再按一次 B 退出双屏</div>
 <dialog id="confirmExit"><strong>退出双屏调色？</strong><p>将关闭上屏预览和下屏控制，保留当前显示效果。</p>
 <div class="line"><button id="cancelExit">B　取消</button><button class="primary" id="acceptExit">A　退出</button></div></dialog>
-<script src="app.js"></script></html>
+<script src="app.js"></script><script src="pad.js"></script></html>

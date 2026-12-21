@@ -7,8 +7,8 @@ Themes, color controls and a power menu for the **ANBERNIC RG DDS**. Install any
 | Module | Framework | Target | Download |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.1 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.1/DDS-Themes-v1.4.1.apk) |
-| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.1/DDS-Color-v1.1.1.zip) |
-| [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.3 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.3/DDS-Power-v1.3.3.zip) |
+| [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.1.2 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.1.2/DDS-Color-v1.1.2.zip) |
+| [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 
 Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Modules/releases). Each release includes SHA-256 checksums. GitHub’s automatic source archives are for developers.
 
@@ -52,9 +52,9 @@ Use the landscape, color patches and grayscale ramp on top while adjusting RGB g
 </p>
 
 1. Install the ZIP in KernelSU and reboot. The installer checks the device and firmware V1.6.27.
-2. Open the module WebUI. The first launch installs a companion without a launcher icon (`io.github.bestoko.dds.color`). Use 本屏调节 for single-screen controls.
-3. Changes apply immediately. 保存配置 overwrites the single profile and restores it at boot. Press B twice on the lower screen to exit.
-4. Before disabling, use 恢复默认 to overwrite the profile with RGB 255/255/255 and 100% saturation. The uninstall script attempts to restore defaults and remove the profile and auto-installed companion.
+2. Open the module WebUI. The first launch installs a companion without a launcher icon (`io.github.bestoko.dds.color`). Use Local for single-screen controls.
+3. Adjustments apply immediately, save automatically and return at boot. The EN / 中文 switch and reference image selection persist too. Undo session restores the values from when you opened the panel. Move up/down, adjust left/right and press A to select. Press B twice to exit or X then A to confirm.
+4. Before disabling, use Reset to overwrite the profile with RGB 255/255/255 and 100% saturation. The uninstall script attempts to restore defaults and remove the profile and auto-installed companion.
 
 ## DDS-Power
 
@@ -67,7 +67,8 @@ Install the ZIP in KernelSU and reboot. With the main user unlocked, lid open an
   <img src="assets/power-menu.png" width="43%" alt="Power menu">
 </p>
 
-- Sleep is selected initially and takes effect immediately. Shutdown and restart open a confirmation screen with Confirm selected. The menu closes after 45 seconds.
+- Sleep is selected initially and takes effect immediately. Shutdown and restart open a confirmation screen with Confirm selected. Set the timeout to 15, 30 or 45 seconds in the WebUI. The default is 45 seconds and changes save automatically.
+- Both the menu and WebUI use Chinese for Chinese system locales and English otherwise. Preview the dual-screen menu from the WebUI without triggering power actions. Press B twice or X to exit the main menu or WebUI. B goes back on subpages.
 - The module takes exclusive control of the power key. Button combinations may behave differently. Disable other power-key handlers first. Disable this module and reboot to restore stock behavior.
 - Advanced reboot targets depend on the firmware. **EDL may leave the screen black and require special recovery tools.** Menu previews and navigation were tested. Sleep, shutdown and advanced reboot targets were not individually verified.
 

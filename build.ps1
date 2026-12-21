@@ -53,6 +53,6 @@ try {
     if ($Module -eq 'Power') {
         if (!(Test-Path out/libc.so)) {adb pull /apex/com.android.runtime/lib64/bionic/libc.so out/libc.so}
         wsl -- sh native.sh
-        Compress-Archive -Path module/keys,module/menu.apk,module/*.sh,module/module.prop -DestinationPath DDS-Power-v1.3.3.zip -Force
+        Compress-Archive -Path module/keys,module/menu.apk,module/*.sh,module/module.prop,module/webroot -DestinationPath DDS-Power-v1.3.4.zip -Force
     }
 } finally { Pop-Location }

@@ -49,7 +49,7 @@ public class Panel extends Activity {
   w.addJavascriptInterface(new Object(){
    int seq; java.util.ArrayDeque<String> events=new java.util.ArrayDeque<>();
    @JavascriptInterface public void send(String msg)throws Exception{
-    if(!msg.matches("(apply|save|chart|exit|restore) [0-9 ]{7,15}"))return;
+    if(!msg.matches("(apply|save|chart|exit|restore|zh|en) [0-9 ]{7,15}"))return;
     events.add(token+" "+(++seq)+" "+msg);if(events.size()>12)events.removeFirst();
     File t=new File(getFilesDir(),"tmp");
     try(FileOutputStream f=new FileOutputStream(t)){f.write(String.join("\n",events).getBytes("UTF-8"));}
@@ -57,9 +57,19 @@ public class Panel extends Activity {
     if(msg.startsWith("exit "))runOnUiThread(Panel.this::finish);
    }
   },"Panel");
-  w.loadUrl("file:///android_asset/index.html#"+rgb);
+  String lang="en".equals(i.getStringExtra("lang"))?"en":"zh";
+  int chart="1".equals(i.getStringExtra("chart"))?1:0;
+  w.loadUrl("file:///android_asset/index.html?lang="+lang+"&chart="+chart+"#"+rgb);
  }
- private void key(String name){if(w!=null)w.evaluateJavascript("exitKey('"+name+"')",null);}
+ private void key(String name){if(w!=null)w.evaluateJavascript("pad('"+name+"')",null);}
+ int stick;
+ @Override public boolean dispatchGenericMotionEvent(MotionEvent e){
+  if(!e.isFromSource(InputDevice.SOURCE_CLASS_JOYSTICK))return super.dispatchGenericMotionEvent(e);
+  float x=e.getAxisValue(0),y=e.getAxisValue(1);
+  int d=Math.max(Math.abs(x),Math.abs(y))<.6f?0:Math.abs(x)>Math.abs(y)?(x>0?1:2):(y>0?3:4);
+  if(d!=stick&&d!=0)key(new String[]{"","Right","Left","Down","Up"}[d]);
+  stick=d;return true;
+ }
  @Override public void onBackPressed(){key("B");}
  @Override public boolean dispatchKeyEvent(KeyEvent e){
   int k=e.getKeyCode();
@@ -67,7 +77,10 @@ public class Panel extends Activity {
   if(k==KeyEvent.KEYCODE_BUTTON_B||k==KeyEvent.KEYCODE_BACK)name="B";
   else if(k==KeyEvent.KEYCODE_BUTTON_X)name="X";
   else if(k==KeyEvent.KEYCODE_BUTTON_A)name="A";
-  else return super.dispatchKeyEvent(e);
+  else if(k>=19&&k<=22){
+   if(e.getAction()==0)key(new String[]{"Up","Down","Left","Right"}[k-19]);
+   return true;
+  }else return super.dispatchKeyEvent(e);
   if(e.getAction()==KeyEvent.ACTION_UP&&!e.isCanceled())key(name);
   return true;
  }
