@@ -2,13 +2,14 @@
 
 简体中文 · [English](README_EN.md)
 
-为 **ANBERNIC RG DDS** 制作的双屏主题、调色工具和电源菜单。三个模块可以单独安装。
+为 **ANBERNIC RG DDS** 制作的双屏主题、调色工具、电源菜单和开机动画。各模块均可单独安装。
 
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.2/DDS-Themes-v1.4.2.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
+| [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
 
 从 [Releases](https://github.com/bestoko/RG-DDS-Modules/releases) 下载上表中的 APK 或 ZIP。GitHub 自动生成的 Source code 压缩包不能直接安装。每个版本附带 SHA-256 校验文件。
 
@@ -75,6 +76,19 @@
 - 菜单和 WebUI 跟随系统语言，中文系统显示中文，其他语言显示英文。WebUI 可安全预览双屏菜单，不执行电源操作。主菜单或 WebUI 双按 B 或按 X 退出，子页面按 B 返回。
 - 模块会独占电源键，组合键行为可能变化。请先停用其他接管电源键的功能。停用本模块并重启可恢复系统行为。
 - 高级重启目标取决于固件。**EDL 可能导致持续黑屏并需要专用工具恢复。** 已验证菜单预览与按键导航，未逐项实测关机、休眠和高级重启。
+
+## DDS 3DS Boot
+
+[下载 DDS-3DSBoot-v1.0.zip](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) · [安装与卸载](KernelSU/DDS-3DSBoot/README.md)
+
+上屏的 3DS 标志随红色波纹入场，下屏的 Nintendo 标志淡入后保持静止。两屏画面均等比放大 3 倍，无裁切。
+
+| 上屏 · 1200 × 720 | 下屏 · 960 × 720 |
+| :---: | :---: |
+| ![上屏](assets/3dsboot/top.png) | ![下屏](assets/3dsboot/bottom.png) |
+
+> **为什么开机时仍会看到 ANBERNIC？**
+> 通电后的首屏由 UEFI 绘制，此时 Android 和 KernelSU 尚未启动。模块只能覆盖 Android 开机动画。**直接替换 UEFI 分区内的 Logo 可能导致固件校验失败，设备无法启动。** 安装本模块无需刷写 UEFI。
 
 ## 相关项目
 

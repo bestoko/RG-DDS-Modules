@@ -1,0 +1,7 @@
+id=dds_anmboot
+name=DDS 3DS Boot
+version=1.0
+versionCode=1
+author=Toko
+description=RG DDS V1.6.27 only. Auto-rearm after successful boot only. dual-screen animation over stock boot. Failure disables module.
+
