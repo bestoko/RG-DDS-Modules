@@ -1,6 +1,14 @@
 package io.github.bestoko.dds.themes;
 
 import android.app.Application;
+import android.app.Activity;
+import android.media.AudioAttributes;
+import android.media.AudioFormat;
+import android.media.AudioTrack;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.util.Log;
 import android.graphics.*;
 import android.content.Context;
 import android.content.pm.PackageInfo;
@@ -276,6 +284,58 @@ public final class Patch implements IXposedHookLoadPackage {
         };
         prefs.registerOnSharedPreferenceChangeListener(listener);
     }
+    private static final class SettingsExit implements Application.ActivityLifecycleCallbacks {
+        private final Handler main = new Handler(Looper.getMainLooper());
+        private final Runnable recover;
+        SettingsExit(Context context) {
+            recover = () -> new Thread(() -> {
+                try {
+                    restartMix(context);
+                } catch (RuntimeException e) {
+                    Log.w("DDS-Themes", "Silent track failed", e);
+                }
+            }, "DDS-SilentTrack").start();
+        }
+        private boolean settings(Activity a) {
+            return (TARGET+".ui.composes.SettingsComposerActivity").equals(a.getClass().getName());
+        }
+        public void onActivityStarted(Activity a) {
+            if (settings(a)) main.removeCallbacks(recover);
+        }
+        public void onActivityStopped(Activity a) {
+            if (!settings(a) || a.isChangingConfigurations()) return;
+            // Back finishes the activity, Home only stops it. Let the launcher resume first.
+            main.removeCallbacks(recover);
+            main.postDelayed(recover, 350);
+        }
+        public void onActivityCreated(Activity a, Bundle b) {}
+        public void onActivityResumed(Activity a) {}
+        public void onActivityPaused(Activity a) {}
+        public void onActivitySaveInstanceState(Activity a, Bundle b) {}
+        public void onActivityDestroyed(Activity a) {}
+    }
+
+    private static void restartMix(Context ctx) {
+        // Match the device-tested silent PCM stream without requesting audio focus.
+        AudioTrack track = new AudioTrack.Builder().setContext(ctx)
+            .setAudioAttributes(new AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_NOTIFICATION)
+                .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION).build())
+            .setAudioFormat(new AudioFormat.Builder().setSampleRate(48000)
+                .setChannelMask(AudioFormat.CHANNEL_OUT_STEREO)
+                .setEncoding(AudioFormat.ENCODING_PCM_16BIT).build())
+            .setBufferSizeInBytes(19200).build();
+        try {
+            short[] silence = new short[48000 * 2];
+            track.play();
+            int written = track.write(silence, 0, silence.length);
+            track.stop();
+            Log.i("DDS-Themes", "Settings exit silent samples=" + written);
+        } finally {
+            track.release();
+        }
+    }
+
     public void handleLoadPackage(LoadPackageParam p) {
         if (!TARGET.equals(p.packageName) || !TARGET.equals(p.processName)) return;
         XposedHelpers.findAndHookMethod(Application.class, "attach", Context.class,
@@ -284,6 +344,7 @@ public final class Patch implements IXposedHookLoadPackage {
                     Context ctx = (Context)param.args[0];
                     PackageInfo info = ctx.getPackageManager().getPackageInfo(TARGET, 0);
                     if (info.getLongVersionCode()!=41 || !"1.0.41_261211".equals(info.versionName)) return;
+                    ((Application)param.thisObject).registerActivityLifecycleCallbacks(new SettingsExit(ctx));
                     install(ctx.getClassLoader());
                     themes(ctx,ctx.getClassLoader());
                 }
@@ -460,6 +521,6 @@ public final class Patch implements IXposedHookLoadPackage {
                 if(active && (long)p.args[0]==0xffffffff00000000L) p.args[0]=style==4?0xfffcfcfa00000000L:0xffffeb0000000000L;
             }
         });
-        XposedBridge.log("DDS-Themes: 1.4.1 loaded for RGCubeCS 41");
+        XposedBridge.log("DDS-Themes: 1.4.2 loaded for RGCubeCS 41");
     }
 }
