@@ -6,7 +6,7 @@
 
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
-| [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.1 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.1/DDS-Themes-v1.4.1.apk) |
+| [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.2/DDS-Themes-v1.4.2.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 
@@ -15,6 +15,8 @@
 ## DDS-Themes
 
 `io.github.bestoko.dds.themes`
+
+**[v1.4.2](https://github.com/bestoko/RG-DDS-Modules/releases/tag/dds-themes-v1.4.2)** 修复从下屏打开掌机设置并退出后，启动器背景音乐偶尔消失的问题。退出时会自动播放一秒静音音频，无需重新插拔 USB。
 
 从下屏打开 **掌机设置 → 显示 → 主题设置**。三列按钮可直接切换双屏主题，重启后保留选择。
 
