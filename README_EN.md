@@ -10,6 +10,7 @@ Themes, color controls, a power menu and a dual-screen boot animation for the **
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README_EN.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
+| [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | BotW · TotK · Diablo III | [Browse files](DDS-Eden-Duo-Companions) |
 
 Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Modules/releases). Each release includes SHA-256 checksums. GitHub’s automatic source archives are for developers.
 
@@ -89,6 +90,25 @@ The 3DS logo appears on the top screen as red waves sweep past it. The Nintendo 
 
 > **Why the ANBERNIC logo still appears**
 > UEFI draws the first logo before Android and KernelSU start. DDS 3DS Boot covers only the Android boot animation. **Replacing the logo directly in the signed UEFI firmware can prevent the device from booting.** Do not flash UEFI for this module.
+
+## DDS-Eden-Duo-Companions
+
+Completed Simplified Chinese dual-screen companion packs and `1200 × 720` small-screen Chinese text enhancement shaders for **Eden Duo** (`dev.igawa6.edenduo`) on **ANBERNIC RG DDS**. Each game folder includes `SHA256SUMS.txt`.
+
+| Game | Title ID | Target | Folder | Companion Localization | Text Enhancement |
+| --- | --- | --- | --- | --- | --- |
+| The Legend of Zelda: Breath of the Wild | `01007EF00011E000` | v1.9.0 / v1.6.0 + DLC | [Breath-of-the-Wild](DDS-Eden-Duo-Companions/Breath-of-the-Wild) | 219 missing UI/status strings & 16 DLC shrines localized, 35 quest names fixed | `DDS_TextSharpen_BOTW.fx` (Bicubic + AA off + CJK CAS micro-contrast) |
+| The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | v1.4.3 | [Tears-of-the-Kingdom](DDS-Eden-Duo-Companions/Tears-of-the-Kingdom) | 45 French effect strings localized, 38 raw fish IDs fixed, 15 prologue/variant actor aliases added (incl. Prologue Master Sword & Champion's Leathers) | `DDS_TextSharpen_TOTK.fx` (Bicubic + AA off + Zonai fine-stroke CAS) |
+| Diablo III: Eternal Collection | `01001B300B9BE000` | v2.7.7 / v2.7.6 | [Diablo-III](DDS-Eden-Duo-Companions/Diablo-III) | 543 Simplified Chinese UI, slot, full 7-class stat, difficulty, act, and major area translations added; mistranslated Dexterity/Armor fixed | `DDS_TextSharpen_D3.fx` (Bicubic + AA off + all-color dark-panel lift & stroke reinforcement) |
+
+**Installation and usage**
+
+1. **Install the companion pack**: Download the `*.dsmod.zip` from the game folder and import/enable it in Eden Duo (remove or replace any previous pack for the same title first).
+2. **Install the text enhancement**: Copy and merge `post_shaders/`, `post_presets/`, and `config/custom/` from the game folder into `/sdcard/Android/data/dev.igawa6.edenduo/files/` on the RG DDS.
+3. **Manual setup (optional)**: To keep your existing per-game `.ini`, copy only `post_shaders/` and `post_presets/`, then long-press the game in Eden Duo → **Per-Game Settings → Graphics**, set Scaling Filter to **Bicubic**, Anti-Aliasing to **None**, and enable the matching `DDS_TextSharpen_*` post-processing preset.
+4. **Tuning**: Adjust `TextSharpness`, `StrokeContrast` / `StrokeBoldness`, and `TextLift` directly in Eden Duo's post-processing menu, or disable the post shader to revert.
+
+> Each per-game `.ini` overrides global `NearestNeighbor` scaling and `SMAA` so `1280 × 720 → 1200 × 720` scaling does not drop pixel columns or smear thin CJK strokes. For Diablo III, because the companion module mounts only the base + update RomFS (excluding the separate Chinese language DLC), randomly generated English loot/skill proper names remain in the base locale while UI labels, slots, stats, acts, difficulties, and major areas are localized.
 
 ## Related project
 

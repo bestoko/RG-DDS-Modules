@@ -1,0 +1,3 @@
+name=DDS Text Sharpen (BOTW)
+description=RG DDS 1200x720 small-screen Chinese text sharpening and CAS micro-contrast filter for Breath of the Wild.
+chain=DDS_TextSharpen_BOTW.fx|DDS_TextSharpen_BOTW|TextSharpness=1.15,SceneSharpness=0.35,StrokeContrast=0.20,HaloClamp=0.06

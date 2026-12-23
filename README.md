@@ -10,6 +10,7 @@
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
+| [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | 旷野之息 · 王国之泪 · 暗黑破坏神 III | [目录下载](DDS-Eden-Duo-Companions) |
 
 从 [Releases](https://github.com/bestoko/RG-DDS-Modules/releases) 下载上表中的 APK 或 ZIP。GitHub 自动生成的 Source code 压缩包不能直接安装。每个版本附带 SHA-256 校验文件。
 
@@ -89,6 +90,25 @@
 
 > **为什么开机时仍会看到 ANBERNIC？**
 > 通电后的首屏由 UEFI 绘制，此时 Android 和 KernelSU 尚未启动。模块只能覆盖 Android 开机动画。**直接替换 UEFI 分区内的 Logo 可能导致固件校验失败，设备无法启动。** 安装本模块无需刷写 UEFI。
+
+## DDS-Eden-Duo-Companions
+
+为 **RG DDS** 上运行 **Eden Duo**（`dev.igawa6.edenduo`）准备的三款游戏下屏伴侣包简中补全成品，以及针对上屏 `1200 × 720` 小屏优化的中文文本锐化与显示增强配置。每个游戏目录均附带 `SHA256SUMS.txt` 校验文件。
+
+| 游戏 | Title ID | 适配版本 | 目录 | 伴侣包汉化补全 | 文本显示增强 |
+| --- | --- | --- | --- | --- | --- |
+| 塞尔达传说：旷野之息 | `01007EF00011E000` | v1.9.0 / v1.6.0 + DLC | [Breath-of-the-Wild](DDS-Eden-Duo-Companions/Breath-of-the-Wild) | 补全 219 处 UI/状态与 16 座 DLC 神庙简中、修复 35 个英文任务名 | `DDS_TextSharpen_BOTW.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
+| 塞尔达传说：王国之泪 | `0100F2C0115B6000` | v1.4.3 | [Tears-of-the-Kingdom](DDS-Eden-Duo-Companions/Tears-of-the-Kingdom) | 汉化 45 项法语装备/料理效果、修复 38 处鱼类裸 ID、补全序章大师之剑与新式英杰服等 15 个缺失 ID 别名 | `DDS_TextSharpen_TOTK.fx`（Bicubic + 关闭 SMAA + 青色细体微调 CAS） |
+| 暗黑破坏神 III：永恒珍藏版 | `01001B300B9BE000` | v2.7.7 / v2.7.6 | [Diablo-III](DDS-Eden-Duo-Companions/Diablo-III) | 补全 543 条官方简中 UI/部位/全职业属性/难度/章节/主城词条，修正敏捷与护甲错翻 | `DDS_TextSharpen_D3.fx`（Bicubic + 关闭 SMAA + 全彩暗底保色提亮与笔画强化） |
+
+**安装与使用说明**
+
+1. **安装下屏伴侣包**：下载对应游戏目录中的 `*.dsmod.zip`，在 Eden Duo 中导入并启用该伴侣包（如先前已安装同款原版伴侣包，请先移除或覆盖）。
+2. **安装文本显示增强**：将对应游戏目录下的 `post_shaders/`、`post_presets/` 与 `config/custom/` 复制合并到设备的 `/sdcard/Android/data/dev.igawa6.edenduo/files/` 目录中。
+3. **手动配置（可选）**：若不想覆盖已有的单游戏 `.ini` 配置，只需复制 `post_shaders/` 和 `post_presets/`，然后在 Eden Duo 中长按对应游戏 → **独立设置 → 图形**，将缩放滤镜设为 **Bicubic**、抗锯齿设为 **无（None）**，并在后处理着色器中启用对应的 `DDS_TextSharpen_*` 预设。
+4. **参数微调**：可在 Eden Duo 的后处理着色器菜单中直接拖动滑块调节 `TextSharpness`、`StrokeContrast` / `StrokeBoldness`、`TextLift` 等参数；停用后处理着色器即可恢复原样。
+
+> 独立配置默认关闭全局的 `NearestNeighbor` 缩放与 `SMAA` 抗锯齿，以避免 `1280 × 720 → 1200 × 720` 横向缩放抽列造成汉字断笔和细笔画发虚。暗黑破坏神 III 伴侣包因模拟器伴侣模块仅挂载本体与升级档 RomFS，随机掉落装备与技能专名仍沿用基础库文本，其余界面与属性面板均已中文化。
 
 ## 相关项目
 

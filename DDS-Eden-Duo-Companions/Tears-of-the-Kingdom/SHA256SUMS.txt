@@ -1,0 +1,4 @@
+7baaac9c2e816890b4f0812a897241359db61f3b55bfb7ebb8c84940a748f059  塞尔达传说 王国之泪 · 普尔亚平板（游戏 1.4.3）（伴侣 1.0.0+purah143.4x3.2.1440.1 简中补全）.dsmod.zip
+1bb2e58a276a6db9baaa805b535c39c94ca5b33f6ae42b3c3a30389639f5e4b1  post_shaders/DDS_TextSharpen_TOTK.fx
+b7c6ae1881fad707e330ace2dd7d7bf0c01392e3f630458170a198571f24c2b4  post_presets/DDS_TextSharpen_TOTK.fxp
+2584a9ae88b7b8585a429b80ddc5fb33bb9451316e07f7377e1e2c837a41303d  config/custom/0100F2C0115B6000.ini

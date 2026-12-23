@@ -1,0 +1,4 @@
+31fcd483d90f7de8cb6abf7eac8830ada041e35108701b2e3d9f2cf39e47e6a2  暗黑破坏神 III 永恒合集（游戏 2.7.7、2.7.6）（伴侣 1.0.0+4x3.3.1440.1 简中补全）.dsmod.zip
+db615375ca19f2949591dfa1cc5b7b1881be1866b83c9489870d5f2ff551e452  post_shaders/DDS_TextSharpen_D3.fx
+af9bf4dec25a9ff0ac6317ffaea3a1fa6f72aa70cf65e775dde3b3191f8a45e7  post_presets/DDS_TextSharpen_D3.fxp
+64ce0fffba1a80ffe7799d26bda3640d5f8e5a874fca20686a4b2752adb755aa  config/custom/01001B300B9BE000.ini
