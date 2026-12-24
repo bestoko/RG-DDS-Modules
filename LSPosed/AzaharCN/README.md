@@ -13,7 +13,7 @@
 2. 仅勾选上表中已安装的目标应用，将模拟器界面语言设为简体中文。
 3. 保存游戏进度，完全退出并重新打开模拟器。进入游戏后按返回键，检查“副屏管理”和“多人联机”等菜单项。
 
-已核对上述安装包的资源和格式参数，尚未真机启用验证。其他版本可能有未覆盖的文字。停用模块后重启模拟器即可恢复原界面。
+已核对上述安装包的资源和格式参数，已通过真机验证。其他版本可能有未覆盖的文字。停用模块后重启模拟器即可恢复原界面。
 
 维护译文时编辑 [zh.tsv](zh.tsv)，每行用一个制表符分隔资源名和译文，保留原文中的格式参数。按[构建说明](../../BUILD.md)在仓库根目录运行 `./build.ps1 AzaharCN`。
 
@@ -25,4 +25,4 @@ Adds Simplified Chinese translations to the in-game drawer, secondary display co
 
 Install on Android 11 or later, enable the module in LSPosed or Vector and select the installed packages listed above. Set the emulator language to Simplified Chinese. Save your game and restart the emulator. Press Back during gameplay to check the drawer.
 
-Resource names and format arguments were checked against the builds listed above. On-device behavior remains unverified. See [build instructions](../../BUILD.md).
+Resource names and format arguments were checked against the builds listed above. Tested successfully on an RG DDS. See [build instructions](../../BUILD.md).
