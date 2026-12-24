@@ -11,6 +11,7 @@ DDS 3DS Boot 使用独立构建脚本，无需 APK 签名密钥。[构建说明]
 | 命令 / Command | 额外依赖 / Additional requirements | 输出 / Output |
 | --- | --- | --- |
 | `./build.ps1 Themes` | Xposed API 82 (automatic download with SHA-256 check) | `LSPosed/DDS-Themes/DDS-Themes.apk` |
+| `./build.ps1 AzaharCN` | Python 3, Xposed API 82 (automatic download with SHA-256 check) | `LSPosed/AzaharCN/AzaharCN.apk` |
 | `./build.ps1 Color` | Python 3 | `KernelSU/DDS-Color/DDS-Color-v1.3.1.zip` |
 | `./build.ps1 Power` | ADB, RG DDS, WSL with clang and lld | `KernelSU/DDS-Power/DDS-Power-v1.3.4.zip` |
 

@@ -1,0 +1,420 @@
+anime4k	Anime4K（仅限 OpenGL）
+apply_region_free_patch	为已安装的应用解除区域限制
+apply_region_free_patch_desc	解除区域限制，让已安装的应用始终显示在 HOME 菜单中。
+async_fs_operations	异步文件操作
+async_fs_operations_description	异步访问模拟文件系统，可显著减少读写卡顿，但可能影响兼容性。
+auto_map_image_description	3DS 按键示意图，突出显示 A 键
+auto_map_prompt	请按下手柄上的对应按键！
+bicubic	双三次插值
+building_shaders	正在构建 %s
+button_combo	组合键
+chat	聊天
+cia_install_error_aborted	已中止安装“%s”，详情请查看日志。
+cia_install_error_encrypted	需要使用真实的 3DS 解密“%s”后才能在 Azahar 中使用。
+cia_install_error_unknown	安装“%s”时发生未知错误，详情请查看日志。
+cia_install_notification_channel_name	Azahar CIA 安装
+clear_streetpass_config	清除擦肩通信配置
+clear_streetpass_config_description	ZipPass 出现问题时可尝试清除配置。
+combo_button_settings	设置组合键
+combo_button_settings_description	选择按下组合键时同时触发的按键。
+compress	压缩
+compress_already	文件已压缩。
+compress_decompress_installed_app	无法压缩或解压已安装的应用。
+compress_failed	压缩失败。
+compress_success	压缩成功。
+compress_unsupported	该文件不支持压缩。
+compressing	正在压缩…
+controller_auto_map	自动映射手柄
+controller_auto_map_description	将所有按键和摇杆轴映射为标准手柄布局
+controller_axis_horizontal	水平轴
+controller_axis_vertical	垂直轴
+controller_clear_all	清除所有映射
+controller_clear_all_confirm	这会移除当前所有手柄映射。
+controller_hotkey_enable_button	热键启用键
+controller_hotkeys_description	设置启用键后，必须同时按住该键才能触发热键。
+core_error_artic_disconnected	Artic Base 连接已断开
+core_error_core_exception_raised	模拟核心发生异常
+core_error_get_loader	找不到对应的加载器，文件类型不兼容
+core_error_loader	加载器出错
+core_error_loader_encrypted	文件已加密
+core_error_loader_error_patches	应用补丁时出错
+core_error_loader_gba_title	这是 GBA 游戏
+core_error_loader_invalid_format	文件已损坏
+core_error_loader_patches_invalid_title	补丁适用于其他应用
+core_error_n3ds_application	这是 New 3DS 应用
+core_error_not_initialized	尚未初始化
+core_error_savestate	即时存档操作失败
+core_error_savestate_build_mismatch	即时存档版本不匹配
+core_error_shutdown_requested	已请求关机
+core_error_success	成功
+core_error_system_files	缺少系统文件
+core_error_system_mode	无法解析文件
+core_error_unknown	未知错误
+decompress	解压
+decompress_failed	解压失败。
+decompress_not_compressed	文件未经压缩。
+decompress_success	解压成功。
+decompress_unsupported	该文件不支持解压。
+decompressing	正在解压…
+delete_cache_select_backend	选择要删除哪个图形接口的着色器缓存
+delete_shader_cache	删除着色器缓存
+deleting_shader_cache	正在删除此游戏的着色器缓存，请稍候…
+dest_title	目标应用
+disabled_button_text	正在加入…
+download	下载
+download_cancelled	下载已取消
+download_cancelled_description	请重新下载，以免系统文件不完整导致异常。
+download_failed	下载失败
+download_failed_description	请检查网络连接后重试。
+download_success	下载完成！
+download_system_files	下载系统文件
+downloading_files	正在下载文件…
+downloading_files_description	请勿关闭应用。
+emulation_secondary_display_enable	启用副屏
+emulation_secondary_display_enable_description	关闭时由 Android 管理外接屏幕。开启后，连接多块屏幕时可在游戏内快捷菜单选择 Azahar 使用的显示器。
+emulation_secondary_display_management	副屏管理
+emulation_secondary_display_opposite	另一块屏幕
+emulation_select_secondary_display	选择显示器
+emulation_switch_secondary_layout	副屏布局
+error_a11y_label	错误：无效
+europe	欧洲
+export_zippass_description	将擦肩通信数据导出为 ZIP 文件
+filesystem_permission	文件访问
+filesystem_permission_description	请在下方授予文件访问权限，以便 Azahar 保存文件。
+filesystem_permission_lost	Azahar 已失去文件管理权限。应用或系统更新后可能需要重新授权。
+filesystem_permission_warning	缺少权限
+game_context_eject	弹出卡带
+game_context_id	编号：
+game_context_insert	插入卡带
+game_context_playtime	游玩时长：
+game_context_region	区域：
+grid_menu_core_export_zippass	导出 ZipPass 数据
+grid_menu_core_import_zippass	导入 ZipPass 数据
+home_menu_warning	系统文件提示
+home_menu_warning_description	Android 存储访问框架读取文件较慢，下载多个版本的系统文件会明显拖慢应用、即时存档和应用列表的加载。请只下载需要的版本。
+how_to_get_keys	<a href=https://web.archive.org/web/20240304203412/https://citra-emu.org/wiki/aes-keys/>如何获取密钥</a>
+import_zippass_description	从 ZIP 文件导入擦肩通信数据
+input_binding_description_horizontal_axis	请向右推动摇杆。
+input_binding_description_vertical_axis	请向上推动摇杆。
+invalid_region	区域无效
+invalid_rom	ROM 无效
+invalid_selection	选择无效
+invalid_system_mode	系统模式无效
+invalid_system_mode_message	请先启用 New 3DS 模式，再加载 New 3DS 专用应用。
+keys_missing	缺少下载系统文件所需的密钥。
+korea	韩国
+layouts_to_cycle	循环切换的布局
+layouts_to_cycle_description	选择使用布局切换热键时依次显示的布局。
+loader_error_applying_patches	应用补丁时出错
+loader_error_applying_patches_description	应用补丁时发生错误，请查看日志了解详情。
+loader_error_encrypted_description	Azahar 不支持加密应用。详情请看<a href=https://azahar-emu.org/blog/game-loading-changes/>官方说明</a>。
+loader_error_generic	加载 ROM 时出错：“%s (%d)”
+loader_error_generic_title	加载应用失败
+loader_error_invalid_format	应用格式无效
+loader_error_invalid_format_description	不支持此格式。<br>支持的文件包括卡带镜像（.cci/.zcci/.3ds）、安装包（.cia/.zcia）、自制程序（.3dsx/.z3dsx）、NCCH（.cxi/.zcxi/.app）和 ELF（.elf/.axf）。
+loader_error_invalid_system_mode	系统模式无效
+loader_error_invalid_system_mode_description	请先启用 New 3DS 模式，再加载 New 3DS 专用应用。
+loader_error_patch_wrong_application	补丁适用于其他应用，请检查补丁与应用是否匹配。
+multiplayer	多人联机
+multiplayer_address_unbanned	已解除地址封禁
+multiplayer_already_in_room	已在房间中
+multiplayer_ban	封禁用户
+multiplayer_chat	聊天
+multiplayer_console_id_collision	主机 ID 冲突
+multiplayer_could_not_connect	无法连接
+multiplayer_create_room	创建
+multiplayer_create_room_error	创建房间失败
+multiplayer_create_room_success	房间创建成功！
+multiplayer_default_room_name	%1$s 的房间
+multiplayer_description	创建或加入房间，与其他玩家一起游戏。
+multiplayer_exit_room	退出房间
+multiplayer_game	游戏
+multiplayer_host_banned	已被房主封禁
+multiplayer_host_kicked	已被房主踢出
+multiplayer_input_invalid	地址无效或名称过短！
+multiplayer_ip_address	IP 地址
+multiplayer_ip_port	端口
+multiplayer_join_room	加入
+multiplayer_join_room_success	已加入房间！
+multiplayer_kick_member	踢出
+multiplayer_lost_connection	连接已断开
+multiplayer_mac_collision	MAC 地址冲突
+multiplayer_max_players_value	人数上限：%d
+multiplayer_member_banned	%1$s 已被封禁
+multiplayer_member_join	%1$s 加入了房间
+multiplayer_member_kicked	%1$s 已被踢出
+multiplayer_member_leave	%1$s 离开了房间
+multiplayer_moderation	房间管理
+multiplayer_moderation_title	封禁名单
+multiplayer_more_options	更多选项
+multiplayer_name_collision	名称重复
+multiplayer_network_error	网络错误
+multiplayer_no_bans	没有被封禁的用户
+multiplayer_no_game_info	任意游戏
+multiplayer_no_preferred_game	无
+multiplayer_no_rooms_found	未找到公开房间
+multiplayer_no_such_user	用户不存在
+multiplayer_password	密码
+multiplayer_password_protected	加密房间
+multiplayer_password_required	需要密码
+multiplayer_permission_denied	权限不足
+multiplayer_player_count	：%1$d/%2$d
+multiplayer_port_invalid	端口无效！
+multiplayer_prefered_game_name_invalid	创建房间前请选择首选游戏。
+multiplayer_public_room	浏览公开房间
+multiplayer_room_browser	公开房间
+multiplayer_room_idle	房间空闲
+multiplayer_room_is_full	房间已满
+multiplayer_room_joined	已加入房间
+multiplayer_room_joining	正在加入房间
+multiplayer_room_moderator	房间管理员
+multiplayer_room_name	房间名称
+multiplayer_room_name_invalid	房间名称长度须为 3 到 20 个字符
+multiplayer_room_uninitialized	房间尚未初始化
+multiplayer_search_public_lobbies	搜索公开房间…
+multiplayer_tap_refresh_to_check_again	点击刷新以重新查找
+multiplayer_unban	解除封禁
+multiplayer_unban_message	确定解除对 %1$s 的封禁吗？
+multiplayer_unban_title	解除用户封禁
+multiplayer_unknown_error	未知错误
+multiplayer_username	用户名
+multiplayer_wifi_direct	Wi-Fi 直连
+multiplayer_wifi_direct_connecting	[ %1$s ] 正在连接 %2$s…
+multiplayer_wifi_direct_error	Wi-Fi 直连失败
+multiplayer_wifi_direct_not_supported	此设备不支持 Wi-Fi 直连
+multiplayer_wifi_direct_permission_needed	请授予 Wi-Fi 权限后重试。
+multiplayer_wifi_direct_searching	[ %1$s ] 正在搜索附近设备…
+multiplayer_wifi_direct_select_peer	[ %1$s ] 请选择要连接的设备
+multiplayer_wifi_direct_setting_up_client	[ %1$s ] 正在加入房间…
+multiplayer_wifi_direct_setting_up_host	[ %1$s ] 正在创建房间…
+multiplayer_wrong_password	密码错误
+multiplayer_wrong_version	版本不匹配
+network_token	网络令牌
+network_token_description	用于公开房间功能的令牌
+north_america	北美
+original_button_text	加入
+prefered_game_name	首选游戏
+preferences_network	网络
+refresh	刷新
+region_free	全区
+region_get_error	出错，请反馈
+render3d_description	选择立体 3D 渲染模式。现代 3D 显示器通常使用左右并排模式。
+render_3d_which_display	立体 3D 渲染
+render_3d_which_display_both	开启（全部屏幕）
+render_3d_which_display_description	选择是否启用立体 3D 及使用的显示器。连接副屏时可单独指定屏幕。
+render_3d_which_display_primary	开启（仅主屏）
+render_3d_which_display_secondary	开启（仅副屏）
+savestate_build_mismatch_message	此即时存档由其他版本创建，无法载入：<br/><b>Azahar %1$s</b>。<br/>请切换到 <b>Azahar %1$s</b>，载入后使用游戏内存档保存进度。<br/><a href=https://azahar-emu.org/blog/understanding-save-states/>了解即时存档</a>
+select_citra_user_folder_description	点击下方按钮选择用户数据目录。
+send	发送
+send_message	发送消息
+setting_disabled_description_angle	设备正在使用 ANGLE 运行 OpenGL，暂时无法更改渲染器。
+setting_disabled_description_incompatible_setting	此选项与其他设置冲突，暂时无法使用。
+shader_cache_deleted	已删除着色器缓存
+side_by_side_full	左右并排（全宽）
+side_sheet_accessibility_pane_title	侧边栏
+simulate_3ds_gpu_timings	模拟 3DS GPU 时序
+simulate_3ds_gpu_timings_description	根据实机测量结果延迟 GPU 完成事件，使游戏运行时序更接近实机。
+simulate_headphones_plugged	模拟插入耳机
+simulate_headphones_plugged_description	模拟 3DS 的耳机连接状态。
+swap_eyes_3d	交换左右眼
+swap_eyes_3d_description	交换左右眼画面，配合左右并排模式可交叉观看立体画面。
+system_files_description	下载系统文件以获取 Mii 文件、启动 HOME 菜单等。
+system_files_download	下载系统文件
+toggle_unique_data_console_type	切换主机专属数据类型
+toggle_unique_data_console_type_desc	在旧版 3DS 和 New 3DS 之间切换专属数据类型，以便在系统设置中下载另一机型的固件。
+type_message	输入消息…
+update_available	有可用更新
+update_check_channel	更新通道
+update_check_channel_description	选择检查更新时使用的发布通道。
+update_check_channel_prerelease	预发布版
+update_check_channel_stable	稳定版
+use_fastinterp	使用快速解释器
+use_fastinterp_description	关闭 CPU JIT 时使用快速解释器代替旧版解释器。重启后生效。
+use_integer_scaling	整数缩放
+use_integer_scaling_description	按 3DS 原始分辨率的整数倍缩放画面。
+use_skip_duplicate_frames	跳过重复帧
+use_skip_duplicate_frames_description	仅显示有变化的帧，也便于外部插帧工具识别新帧。
+username_invalid	用户名须由 4 到 20 个字母或数字组成。
+username_uses_system	此项与 3DS 系统用户名关联。
+web_api_url	Web API 地址
+web_api_url_description	公开房间功能使用的 Web API 地址
+zippass_clear_success	清除成功。
+zippass_export_failed	导出失败。
+zippass_export_nothing	没有可导出的内容。
+zippass_export_successful	导出成功。
+zippass_file_not_found	导入失败，未找到 ZipPass 文件。
+zippass_import_failed	导入失败。
+zippass_import_nothing	没有可导入的内容。
+zippass_import_successful	导入成功。
+add_games_folder	添加文件夹
+application_settings	单独设置
+bottom_resolution	下屏分辨率
+bottom_resolution_1x	原生（320×240）
+bottom_resolution_description	单独设置下屏渲染分辨率。设为低于上屏可减轻 GPU 负担。
+bottom_resolution_same_as_top	与上屏相同
+check_for_updates	检查更新
+check_for_updates_description	有新版本时在应用内显示通知。
+controller_reset_all	将所有按键映射恢复为全局设置
+controller_reset_all_confirm	这会将全部手柄映射恢复为全局设置。
+core_error_shader_cache_crash	着色器缓存导致崩溃
+custom_driver_non_adreno_warning	检测到非 Adreno GPU
+custom_driver_non_adreno_warning_description	大多数自定义驱动仅适用于高通 Adreno GPU，请仅安装适配当前 GPU 的驱动。
+dynamic_resolution	动态分辨率
+dynamic_resolution_description	GPU 跟不上时自动降低内部分辨率，最低降至原设置的一半。
+editing_global_when_customized	此项已有单独设置，当前正在编辑全局设置。
+game_card_read_timing	模拟卡带读取速度
+game_card_read_timing_description	模拟实机卡带的读取速度。加载耗时将增加数倍，可修复部分游戏的兼容性问题。
+games_folder_already_added	该文件夹已在列表中
+games_folders_empty	尚未添加文件夹
+games_folders_message	Azahar 会列出这些文件夹中的应用。从列表移除文件夹不会删除文件。
+global_settings	全局设置
+hitch_overlay_show	显示卡顿监测浮层
+incompatible_texture_filter	纹理滤镜不兼容
+lan_permission	局域网访问
+lan_permission_description	允许访问局域网，以连接真实的 3DS 进行系统设置等操作。
+lan_permission_lost	Azahar 已失去局域网访问权限。应用或系统更新后可能需要重新授权。
+lan_permission_manual	请授予“附近的设备”权限。
+lan_warning_description	Azahar 需要局域网访问权限才能连接真实的 3DS 进行系统设置等操作。
+left_stick_dpad_normal_toast	左摇杆和方向键已恢复默认
+left_stick_dpad_swapped_toast	已互换左摇杆和方向键
+missing_permissions	缺少权限
+mod_badge_120_desc	有可用的 120 帧模组
+mod_badge_60_desc	有可用的 60 帧模组
+mods	模组
+mods_add_folder	添加文件夹
+mods_builtin_section	内置模组
+mods_conflict_builtin_code_binary	该模组会替换游戏程序或为其应用 BPS 补丁，可能导致 %1$s 失效。
+mods_conflict_builtin_exheader	%1$s 不支持此模组的 exheader.bin，启动时将跳过。
+mods_conflict_code_binary	两个模组都修改了游戏程序（code.bps / code.bin），同时启用可能出错。
+mods_conflict_code_overlap	两个模组修改了同一段游戏代码。
+mods_conflict_enable_anyway	仍然启用
+mods_conflict_exheader	两个模组均包含 exheader.bin，只能加载一个。
+mods_conflict_keep_disabled	保持禁用
+mods_conflict_message	启用“%1$s”可能与以下已启用的模组冲突：\n\n%2$s
+mods_conflict_romfs_bin	两个模组均替换整个 RomFS（romfs.bin），只能加载一个。
+mods_conflict_romfs_bin_layered	完整的 romfs.bin 会覆盖另一模组的 LayeredFS（romfs/）文件。
+mods_conflict_romfs_files	两个模组修改了 %1$d 个相同的 RomFS 文件（例如 %2$s）。
+mods_conflict_title	检测到模组冲突
+mods_credit	作者：%1$s
+mods_delete_confirm	移除
+mods_delete_content_desc	移除 %1$s
+mods_delete_message	从 Azahar 移除“%1$s”吗？原文件夹将会保留。
+mods_delete_title	移除外部模组？
+mods_external_added	已添加 %1$s
+mods_external_copy_failed	复制模组文件失败。
+mods_external_legacy_hint	在 load/mods/%1$s/ 下还发现了未受管理的模组文件，它们将继续生效。
+mods_external_no_files	未找到模组文件。请选择包含 code.ips、code.bps 或 exheader.bin 等文件的文件夹。
+mods_external_none	尚未添加外部模组。点击“添加文件夹”导入模组。
+mods_external_open_failed	无法打开所选文件夹。
+mods_external_section	外部模组
+mods_external_storage_error	无法访问 Azahar 模组文件夹。
+mods_for_version	适用于 %1$s。
+mods_needs_120hz	需要刷新率为 120 Hz 的屏幕。
+mods_none	此游戏没有内置模组。
+mods_part_code_bin	程序文件
+mods_part_code_bps	代码补丁（BPS）
+mods_part_code_ips	代码补丁（IPS）
+mods_part_exheader	扩展头
+mods_part_other	模组文件
+mods_part_romfs_bin	RomFS 镜像
+mods_part_romfs_files	RomFS（%1$d 个文件）
+multiplayer_hide_empty_rooms	隐藏空房间
+multiplayer_hide_full_rooms	隐藏已满房间
+no_preference	无偏好
+no_savestates	未找到即时存档
+notifications_permission	通知
+notifications_permission_description	点击下方按钮授予通知权限。
+output_resolution	输出分辨率
+output_resolution_description	按屏幕分辨率的一定比例绘制，再由显示器放大。降低比例可提升速度，但画面会变模糊。
+output_resolution_value	输出分辨率：%1$d%%
+per_app_settings_unsupported	不支持单独设置
+per_app_settings_unsupported_description	此应用不支持单独设置，可能是因为它是自制程序。
+post_processing_shader	后处理着色器
+post_processing_shader_description	使用 Azahar 目录下 shaders 文件夹中的 .glsl 文件处理画面。
+post_processing_shader_description_presets	使用自定义着色器（Azahar 目录下 shaders 文件夹中的 .glsl 文件）或 RetroArch 预设处理画面。
+post_processing_shader_none	无
+remove_games_folder	从列表移除
+reset_all_settings	重置所有设置
+reset_all_settings_description	全部设置（包括各应用的单独设置）都将恢复默认值。此操作无法撤销。
+reset_setting_global_confirmation	将此单独设置恢复为全局值吗？
+reset_settings_to_global	重置单独设置
+reset_settings_to_global_description	此应用的所有单独设置都将恢复为全局值。此操作无法撤销。
+savestate_error_message	无法创建或载入即时存档。<br/><br/>%1$s
+screen_supersampling	超级采样
+screen_supersampling_description	内部分辨率高于显示分辨率时，对多个采样点取平均值来生成每个显示像素，减少锯齿。
+screen_upscaling	画面放大
+screen_upscaling_bottom	同时放大下屏
+screen_upscaling_bottom_description	对上屏和下屏都应用放大处理。
+screen_upscaling_cubic	三次插值
+screen_upscaling_description	选择内部分辨率低于显示分辨率时的画面放大方式。
+screen_upscaling_filter	无
+screen_upscaling_light	轻量
+screen_upscaling_sharpness	放大锐度
+screen_upscaling_sharpness_description	调整放大画面的锐化程度。低于 100% 时画面更柔和。
+screen_upscaling_sharpness_value	放大锐度：%1$d%%
+selecting_user_directory_without_write_permissions	已失去用户数据目录的写入权限。请重新选择保存存档等数据的目录。
+shader_cache_crash	着色器缓存导致崩溃
+shader_cache_crash_message	上次构建此游戏的着色器缓存时 Azahar 意外退出。图形驱动可能因某个着色器崩溃，继续运行可能再次崩溃。<br/><br/>要重置缓存，请在列表中长按游戏并选择<b>删除着色器缓存</b>。
+shader_pack_connecting	正在连接…
+shader_pack_download	下载 RetroArch 着色器
+shader_pack_download_button	下载
+shader_pack_download_failed	下载着色器失败
+shader_pack_download_first	RetroArch 预设来自 libretro 的着色器包，将下载到应用专用目录（约 55 MB）。
+shader_pack_download_item	下载 RetroArch 着色器…
+shader_pack_downloading	正在下载 RetroArch 着色器
+shader_pack_unpacking	正在解压…
+shader_pack_update_confirm	下载最新的 libretro 着色器包（约 55 MB）并替换现有版本。现在下载吗？
+shader_pack_update_item	下载最新 RetroArch 着色器…
+shader_preset_3d_off_only	%1$s（仅关闭 3D 时可用）
+stand_in_shaders	临时替代着色器
+stand_in_shaders_auto	自动
+stand_in_shaders_description	等待着色器编译时，先用通用着色器绘制物体，避免画面缺失。
+stand_in_shaders_on	开启
+swap_left_stick_dpad	互换左摇杆和方向键
+swap_left_stick_dpad_description	手柄方向键控制圆形滑垫，左摇杆控制方向键。屏幕虚拟按键不受影响。
+turbo_hold_hotkey	加速（按住）
+turbo_toggle_hotkey	加速（切换）
+update_candidate_install	仍然安装
+update_candidate_label	候选版用于正式发布前的测试。
+update_candidate_warning	%1$s %2$s 是发布前的候选测试版，可能存在正式版没有的问题。
+update_candidate_warning_title	安装候选版？
+update_check_failed	检查更新失败：%1$s
+update_checking	正在检查更新…
+update_download	下载并安装
+update_download_failed	更新下载失败：%1$s
+update_downloading	正在下载…
+update_downloading_size	正在下载… %1$d%%（%2$s / %3$s）
+update_error_not_an_app	下载的文件不是应用安装包
+update_error_not_newer	下载的版本不比当前版本新
+update_error_other_app	下载的是 %1$s，与当前应用不符
+update_error_other_file	下载的文件与发布清单不符
+update_error_other_key	安装包签名与当前应用不符
+update_home_description	在 GitHub 上查找并安装新版本。
+update_install_failed	更新安装失败：%1$s
+update_installed	当前版本为 %1$s %2$s。
+update_later	稍后
+update_no_notes	暂无更新说明。
+update_none	%1$s %2$s 已是最新版本。
+update_retry	重试
+update_title	发现新版本 %1$s %2$s
+update_title_candidate	发现候选版 %1$s %2$s
+use_global	已单独设置，长按恢复全局值
+use_limit_frames_ahead_of_gpu	限制领先 GPU 的帧数
+use_limit_frames_ahead_of_gpu_description	限制模拟线程领先 GPU 的帧数。开启后可降低输入延迟，但可能影响性能。
+use_native_execution	原生代码执行
+use_native_execution_description	在支持 32 位 ARM 代码的处理器核心上直接运行游戏代码，其余部分由 JIT 处理。需要启用 CPU JIT，重启后生效。
+wide_top_screen	上屏 16:9 宽屏
+wide_top_screen_description	在任意显示器上以上屏 16:9 比例显示，支持的游戏可看到更宽的场景。下屏比例不变。仅限 Vulkan。
+savestates	即时存档
+emulation_save_state	保存即时存档
+emulation_load_state	载入即时存档
+emulation_switch_screen_layout	横屏布局
+emulation_switch_portrait_layout	竖屏布局
+menu_emulation_amiibo	amiibo 管理
+app_disclaimer	本软件可运行 Nintendo 3DS 应用，不包含任何游戏。\n\n开始模拟前，请选择存放 Azahar 用户数据的文件夹。
+citra_description	开源 3DS 模拟器\n采用 GPLv3 或更高版本许可协议
+filesystem_permission_warning_description	Azahar 需要管理设备上的文件才能保存和管理数据。\n\n请先授予“文件访问”权限。
+incompatible_texture_filter_description	所选纹理滤镜 Anime4K 与 Vulkan 渲染器不兼容。\n纹理滤镜将设为“无”。
+invalid_user_directory	所选用户目录无效。\n请从设备存储的根目录开始，重新选择用户目录。
+update_available_description	发现新版 Azahar（%1$s）。\n现在下载吗？

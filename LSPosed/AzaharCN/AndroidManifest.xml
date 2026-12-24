@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.bestoko.azaharcn" android:versionCode="1" android:versionName="1.0">
+<uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35"/>
+<application android:label="Azahar 简中补全" android:hasCode="true" android:allowBackup="false">
+<meta-data android:name="xposedmodule" android:value="true"/>
+<meta-data android:name="xposeddescription" android:value="补全 AzaharPlus 和 Azahar RF 的简体中文界面"/>
+<meta-data android:name="xposedminversion" android:value="82"/>
+<meta-data android:name="xposedscope" android:resource="@array/scope"/></application></manifest>

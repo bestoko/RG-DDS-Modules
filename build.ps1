@@ -1,12 +1,12 @@
 # Build one module from the repository root with PowerShell 7.
-param([Parameter(Mandatory)][ValidateSet("Themes","Power","Color")]$Module)
+param([Parameter(Mandatory)][ValidateSet("Themes","AzaharCN","Power","Color")]$Module)
 $ErrorActionPreference="Stop"
 $PSNativeCommandUseErrorActionPreference=$true
 $sdk=$env:ANDROID_HOME
 if (!$sdk) {throw "Set ANDROID_HOME to the Android SDK directory"}
 $tools=Join-Path $sdk 'build-tools/35.0.0'
 $android=Join-Path $sdk 'platforms/android-36/android.jar'
-$project=if ($Module -eq 'Themes') {'LSPosed/DDS-Themes'} else {"KernelSU/DDS-$Module"}
+$project=if ($Module -eq 'Themes') {'LSPosed/DDS-Themes'} elseif ($Module -eq 'AzaharCN') {'LSPosed/AzaharCN'} else {"KernelSU/DDS-$Module"}
 Push-Location (Join-Path $PSScriptRoot $project)
 try {
     $work=Join-Path 'out' ([guid]::NewGuid().ToString('N'))
@@ -18,9 +18,14 @@ try {
     $cp=$android
     $dexArgs=@()
     $resources=@()
-    if ($Module -eq 'Themes') {
+    if ($Module -in 'Themes','AzaharCN') {
         $src='Patch.java'
         $dest='DDS-Themes.apk'
+        if ($Module -eq 'AzaharCN') {
+            python generate.py "$work/Words.java"
+            $src=@('Patch.java', "$work/Words.java")
+            $dest='AzaharCN.apk'
+        }
         $resources=@('-S','res','-A','assets')
         $api=30
         $jar='out/api-82.jar'
