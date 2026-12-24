@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DDS-PowerGuard</string>
+    <string name="app_subtitle">Quick Settings tile · Ignore short-press Power sleep while screen is on</string>
+    <string name="xposed_description">RG DDS · Quick Settings tile to ignore accidental short-press Power sleep while keeping long-press power menu, lid sleep and wake.</string>
+
+    <string name="tile_label">PowerGuard</string>
+    <string name="tile_subtitle_on">On · Short-press ignored</string>
+    <string name="tile_subtitle_off">Off</string>
+    <string name="tile_subtitle_not_active">Enable in LSPosed</string>
+
+    <string name="status_not_active">Module Inactive</string>
+    <string name="status_not_active_desc">Enable DDS-PowerGuard in LSPosed, select only System Framework (android), and reboot the device.</string>
+
+    <string name="status_guard_on">PowerGuard On</string>
+    <string name="status_guard_on_desc">Short-press Power sleep is currently ignored while the screen is on. Long-press power menu, lid-close sleep, and waking via Power remain unaffected.</string>
+
+    <string name="status_guard_off">PowerGuard Off</string>
+    <string name="status_guard_off_desc">Power button uses stock behavior. Toggle the PowerGuard Quick Settings tile before playing.</string>
+
+    <string name="blocked_count_format">Blocked since boot: %d</string>
+    <string name="hook_info_none">Hooks: waiting for activation</string>
+    <string name="hook_info_format">Hooks: %s</string>
+
+    <string name="btn_turn_on">Enable PowerGuard</string>
+    <string name="btn_turn_off">Disable PowerGuard</string>
+    <string name="btn_toggle_unavailable">Enable in LSPosed and reboot first</string>
+    <string name="btn_add_tile">Add Quick Settings Tile</string>
+    <string name="btn_refresh">Refresh</string>
+
+    <string name="toast_hook_not_ready">Enable DDS-PowerGuard for System Framework in LSPosed and reboot</string>
+    <string name="toast_refreshed">Status refreshed</string>
+    <string name="tile_add_success">PowerGuard tile added to Quick Settings</string>
+    <string name="tile_already_added">PowerGuard tile is already in Quick Settings</string>
+    <string name="tile_add_manual_hint">Pull down Quick Settings, tap Edit, and drag the PowerGuard tile into the panel</string>
+
+    <string name="rules_title">How it works</string>
+    <string name="rules_body">• Short-press Power (screen on): ignored while active — no black flicker or game interruption\n• Long-press Power: passed through untouched (works alongside DDS-Power)\n• Lid-close sleep: Hall sensor path is untouched\n• Short-press Power (screen off): wakes the device normally without stuck keys\n• Reboot reset: automatically resets to Off on every reboot</string>
+</resources>

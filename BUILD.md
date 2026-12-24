@@ -4,6 +4,8 @@
 
 DDS 3DS Boot 使用独立构建脚本，无需 APK 签名密钥。[构建说明](KernelSU/DDS-3DSBoot/README.md#构建) · [Standalone build, no APK signing key required](KernelSU/DDS-3DSBoot/README_EN.md#build)
 
+DDS-PowerGuard 为独立 Gradle 工程，在 `LSPosed/DDS-PowerGuard` 目录运行 `gradle :app:assembleRelease` 即可构建。[构建说明](LSPosed/DDS-PowerGuard/README.md#从源码构建) · [Build instructions](LSPosed/DDS-PowerGuard/README.md#build-from-source)
+
 使用 Windows、PowerShell 7、JDK 17 或更新版本、Android SDK Platform 36 和 Build Tools 35.0.0。设置 `ANDROID_HOME` 和 `DDS_KEYSTORE`（自己的单密钥签名库绝对路径）。默认交互输入密码，自动构建可传入环境变量 `DDS_STORE_PASS`。请勿把签名文件或密码提交到仓库。
 
 在仓库根目录运行对应命令。自编译 APK 使用你自己的签名，无法直接覆盖签名不同的应用。

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DDS-PowerGuard</string>
+    <string name="app_subtitle">快捷磁贴控制 · 仅忽略亮屏短按电源键息屏</string>
+    <string name="xposed_description">RG DDS · 下拉快捷磁贴一键忽略亮屏短按电源键息屏，保留长按电源菜单、合盖息屏与息屏亮屏。</string>
+
+    <string name="tile_label">电源防误触</string>
+    <string name="tile_subtitle_on">已开启 · 忽略短按</string>
+    <string name="tile_subtitle_off">已关闭</string>
+    <string name="tile_subtitle_not_active">未在LSPosed激活</string>
+
+    <string name="status_not_active">模块未激活</string>
+    <string name="status_not_active_desc">请在 LSPosed 中启用 DDS-PowerGuard，作用域仅勾选「系统框架 (android)」，然后重启设备即可生效。</string>
+
+    <string name="status_guard_on">防误触已开启</string>
+    <string name="status_guard_on_desc">当前已忽略亮屏短按电源键息屏。长按电源菜单（如 DDS-Power）、合盖息屏及息屏按电源键亮屏均保持正常。</string>
+
+    <string name="status_guard_off">防误触已关闭</string>
+    <string name="status_guard_off_desc">当前电源键处于默认行为。玩游戏前下拉点击「电源防误触」磁贴即可一键开启。</string>
+
+    <string name="blocked_count_format">本次开机已拦截：%d 次</string>
+    <string name="hook_info_none">Hook 状态：等待激活</string>
+    <string name="hook_info_format">Hook 状态：%s</string>
+
+    <string name="btn_turn_on">开启电源防误触</string>
+    <string name="btn_turn_off">关闭电源防误触</string>
+    <string name="btn_toggle_unavailable">需先在 LSPosed 激活并重启</string>
+    <string name="btn_add_tile">添加到下拉磁贴</string>
+    <string name="btn_refresh">刷新状态</string>
+
+    <string name="toast_hook_not_ready">请先在 LSPosed 勾选「系统框架」并重启设备</string>
+    <string name="toast_refreshed">状态已刷新</string>
+    <string name="tile_add_success">已添加「电源防误触」磁贴到下拉快捷面板</string>
+    <string name="tile_already_added">「电源防误触」磁贴已在快捷面板中</string>
+    <string name="tile_add_manual_hint">请下拉通知栏点击编辑按钮，手动将「电源防误触」磁贴拖入面板</string>
+
+    <string name="rules_title">生效规则说明</string>
+    <string name="rules_body">• 亮屏短按电源键：开启磁贴后直接无视，不闪屏、不中断游戏\n• 长按电源键：完全放行，正常呼出 DDS-Power 等长按电源菜单\n• 合盖息屏：霍尔开关独立通道，不受任何影响\n• 息屏按电源键：正常唤醒亮屏，不会卡键\n• 重启自动复位：设备重启后默认恢复关闭状态，防止遗忘</string>
+</resources>
