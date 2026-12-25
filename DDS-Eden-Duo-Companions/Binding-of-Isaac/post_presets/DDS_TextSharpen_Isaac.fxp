@@ -1,0 +1,3 @@
+name=DDS_TextSharpen_Isaac
+description=RG DDS 1200x720 CJK text readability & CAS sharpening for The Binding of Isaac
+chain=DDS_TextSharpen_Isaac.fx|DDS_TextSharpen_Isaac|TextSharpness=1.25,SceneSharpness=0.35,StrokeContrast=0.26,DarkTextLift=0.08,HaloClamp=0.06

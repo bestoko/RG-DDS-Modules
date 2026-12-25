@@ -1,0 +1,4 @@
+dd22244eeed7de10094a742e3c9fc4f418b0fe1b07bdea1faf85d441aaf08990  config/custom/0100F43008C44000.ini
+b69c3a345593e1b7c55552f3497e4fa2a7520e89684c9a5b7368600f4c2b5a3a  post_presets/DDS_TextSharpen_ZA.fxp
+3d68d0c44ba9e1ed94163d3ad5893a291dd6cb4323697b4fcafd03a67e31e139  post_shaders/DDS_TextSharpen_ZA.fx
+7d6058409d6c53f19028b3ec3a92df0b879c2e7f0bdfa0eafd2fe3249fda4996  宝可梦传说 Z-A（游戏 2.0.2）（伴侣 1.1.0+4x3.6.1440.1 简中补全）.dsmod.zip

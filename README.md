@@ -13,7 +13,7 @@
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 | [DDS-PlayDS](KernelSU\DDS-PlayDS/README.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
-| [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | 旷野之息 · 王国之泪 · 暗黑破坏神 III | [目录下载](DDS-Eden-Duo-Companions) |
+| [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | 15 款 Switch 游戏（伴侣包简中/4:3 修复 + 文本锐化） | [目录下载](DDS-Eden-Duo-Companions) |
 
 从 [Releases](https://github.com/bestoko/RG-DDS-Modules/releases) 下载上表中的 APK 或 ZIP。GitHub 自动生成的 Source code 压缩包不能直接安装。每个版本附带 SHA-256 校验文件。
 
@@ -119,13 +119,22 @@
 
 ## DDS-Eden-Duo-Companions
 
-为 **RG DDS** 上运行 **Eden Duo**（`dev.igawa6.edenduo`）准备的三款游戏下屏伴侣包简中补全成品，以及针对上屏 `1200 × 720` 小屏优化的中文文本锐化与显示增强配置。每个游戏目录均附带 `SHA256SUMS.txt` 校验文件。
+为 **RG DDS** 上运行 **Eden Duo**（`dev.igawa6.edenduo`）整理的 **15 款 Switch 游戏** 下屏伴侣包简中/4:3 比例修复成品，以及针对上屏 `1200 × 720` 小屏优化的中文文本锐化与显示增强配置。每个游戏目录均附带 `SHA256SUMS.txt` 校验文件。
 
-| 游戏 | Title ID | 适配版本 | 目录 | 伴侣包汉化补全 | 文本显示增强 |
+| 游戏 | Title ID | 适配版本 | 目录 | 伴侣包汉化 / 比例 / 渲染修复 | 文本显示增强 |
 | --- | --- | --- | --- | --- | --- |
-| 塞尔达传说：旷野之息 | `01007EF00011E000` | v1.9.0 / v1.6.0 + DLC | [Breath-of-the-Wild](DDS-Eden-Duo-Companions/Breath-of-the-Wild) | 补全 219 处 UI/状态与 16 座 DLC 神庙简中、修复 35 个英文任务名 | `DDS_TextSharpen_BOTW.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
+| 塞尔达传说：旷野之息 | `01007EF00011E000` | v1.9.0 / v1.6.0 + DLC | [Breath-of-the-Wild](DDS-Eden-Duo-Companions/Breath-of-the-Wild) | 补全 219 处 UI/状态与 16 座 DLC 神庙简中、修复 35 个英文任务名；独立配置修复白水与泛光过曝（`gpu_accuracy=1` + `use_reactive_flushing` + `fix_bloom_effects`） | `DDS_TextSharpen_BOTW.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
 | 塞尔达传说：王国之泪 | `0100F2C0115B6000` | v1.4.3 | [Tears-of-the-Kingdom](DDS-Eden-Duo-Companions/Tears-of-the-Kingdom) | 汉化 45 项法语装备/料理效果、修复 38 处鱼类裸 ID、补全序章大师之剑与新式英杰服等 15 个缺失 ID 别名 | `DDS_TextSharpen_TOTK.fx`（Bicubic + 关闭 SMAA + 青色细体微调 CAS） |
 | 暗黑破坏神 III：永恒珍藏版 | `01001B300B9BE000` | v2.7.7 / v2.7.6 | [Diablo-III](DDS-Eden-Duo-Companions/Diablo-III) | 补全 543 条官方简中 UI/部位/全职业属性/难度/章节/主城词条，修正敏捷与护甲错翻 | `DDS_TextSharpen_D3.fx`（Bicubic + 关闭 SMAA + 全彩暗底保色提亮与笔画强化） |
+| 马力欧卡丁车 8 豪华版 | `0100152000022000` | v4.0.x | [Mario-Kart-8-Deluxe](DDS-Eden-Duo-Companions/Mario-Kart-8-Deluxe) | 原 `1240 × 1080` 重构为 4:3 `1440 × 1080`；补全 62 处英文 UI、`.so` `USen→CNzh`、补齐 65,487 字形分页中文字库 | `DDS_TextSharpen_MK8.fx`（Bicubic + 关闭 SMAA + 亮色 UI 锐化） |
+| 塞尔达传说：织梦岛 | `01006BB00C6F0000` | 4:3 1440p | [Links-Awakening](DDS-Eden-Duo-Companions/Links-Awakening) | 修复 `CN/CNch` MSBT 误判回退英文的隐藏 Bug，补全 4 个英文页面标题 | `DDS_TextSharpen_LA.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
+| 塞尔达传说：智慧的再现 | `01008CF01BAAC000` | 4:3 1440p | [Echoes-of-Wisdom](DDS-Eden-Duo-Companions/Echoes-of-Wisdom) | 原伴侣包已原生支持官方简中与 4:3（本目录仅提供文本增强配置） | `DDS_TextSharpen_EOW.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
+| 以撒的结合：胎衣+ | `010021C000B6A000` | 4:3 1440p | [Binding-of-Isaac](DDS-Eden-Duo-Companions/Binding-of-Isaac) | 原伴侣包（`.zh.2`）已完整简中与 4:3（本目录仅提供文本增强配置） | `DDS_TextSharpen_Isaac.fx`（Bicubic + 关闭 SMAA + 暗色界面提亮 CAS） |
+| 星之卡比 Wii 豪华版 | `01006B601380E000` | 4:3 1440p | [Kirby-Return-to-Dream-Land-Deluxe](DDS-Eden-Duo-Companions/Kirby-Return-to-Dream-Land-Deluxe) | 原伴侣包已完整简中与 4:3（本目录仅提供文本增强配置） | `DDS_TextSharpen_Kirby.fx`（Bicubic + 关闭 SMAA + 亮色 UI 锐化） |
+| 宝可梦 晶灿钻石 / 明亮珍珠 | `0100000011D90000`<br>`010018E011D92000` | 4:3 1440p | [Pokemon-BDSP](DDS-Eden-Duo-Companions/Pokemon-BDSP) | 原双版本伴侣包已内置简繁中文与 4:3（本目录提供双版本文本增强配置） | `DDS_TextSharpen_BDSP.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
+| 宝可梦 剑 / 盾 | `0100ABF008968000`<br>`01008DB008C2C000` | 4:3 1440p | [Pokemon-Sword-Shield](DDS-Eden-Duo-Companions/Pokemon-Sword-Shield) | 补全双版本伴侣包 15 个英文页面标题为简中 | `DDS_TextSharpen_SwSh.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
+| 宝可梦 朱 / 紫 | `0100A3D008C5C000`<br>`01008F6008C5E000` | 4:3 1440p | [Pokemon-Scarlet-Violet](DDS-Eden-Duo-Companions/Pokemon-Scarlet-Violet) | 原双版本伴侣包已内置简中与 4:3（本目录提供双版本文本增强配置） | `DDS_TextSharpen_SV.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
+| 宝可梦传说 Z-A | `0100F43008C44000` | v2.0.2 | [Pokemon-Legends-ZA](DDS-Eden-Duo-Companions/Pokemon-Legends-ZA) | 补全 18 个法语页面标题为官方简中术语（需启用游戏 **v2.0.2** 更新） | `DDS_TextSharpen_ZA.fx`（Bicubic + 关闭 SMAA + 汉字微对比度 CAS） |
 
 **安装与使用说明**
 

@@ -1,0 +1,3 @@
+name=DDS_TextSharpen_ZA
+description=RG DDS 1200x720 CJK text readability & CAS sharpening for Pokemon Legends Z-A
+chain=DDS_TextSharpen_ZA.fx|DDS_TextSharpen_ZA|TextSharpness=1.20,SceneSharpness=0.30,StrokeContrast=0.24,HaloClamp=0.06

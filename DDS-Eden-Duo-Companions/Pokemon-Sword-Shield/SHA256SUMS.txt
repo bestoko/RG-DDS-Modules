@@ -1,0 +1,6 @@
+de3c50ed1c8215a2b2a533ba176ff0b39747dc1e167b542af735f705c8d369eb  config/custom/01008DB008C2C000.ini
+de3c50ed1c8215a2b2a533ba176ff0b39747dc1e167b542af735f705c8d369eb  config/custom/0100ABF008968000.ini
+c638aed39a9beaaddc10f19cdc3d44c00961dcb298e9a57648c3ced4250ed2a6  post_presets/DDS_TextSharpen_SwSh.fxp
+5851d2324dc54c5f5318ba6b05cda6cdd38687533b3d471a7fedc99b8634ee5e  post_shaders/DDS_TextSharpen_SwSh.fx
+5dd5fe25fa5424f88c7016a7529ec09b6d49675dc560a6b74f7b0548cd49e971  宝可梦 剑（伴侣 1.0.2+4x3.11.1440.1 简中补全）.dsmod.zip
+6517c1f51059690875c613a9428f1632417cbbcde2e750ba4c755ce42089c03d  宝可梦 盾（伴侣 1.0.2+4x3.11.1440.1 简中补全）.dsmod.zip

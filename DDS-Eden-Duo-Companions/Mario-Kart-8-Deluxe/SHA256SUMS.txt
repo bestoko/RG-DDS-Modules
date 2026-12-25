@@ -1,0 +1,4 @@
+ed9c3eaf1ce99fe6619ecda207c137a9e44fa258c807005aa4fb9fc532a44042  config/custom/0100152000022000.ini
+b6301cb66c007acc571fb4633d777f2dc5c91a429e3eedb645cc134c5217140a  post_presets/DDS_TextSharpen_MK8.fxp
+97bfd4299bc1f2b8952835b996d88df4fbc62c0b575f6c96e9745eb3b9f00a51  post_shaders/DDS_TextSharpen_MK8.fx
+528c9a75ebc8aff433bed6e2271b7c62efecbb9290f7cb8de62827d606b55358  马力欧卡丁车 8 豪华版（游戏 4.0.x）（伴侣 1.0.2+4x3.1440 简中补全）.dsmod.zip

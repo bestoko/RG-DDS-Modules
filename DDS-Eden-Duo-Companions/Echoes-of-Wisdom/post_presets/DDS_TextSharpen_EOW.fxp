@@ -1,0 +1,3 @@
+name=DDS_TextSharpen_EOW
+description=RG DDS 1200x720 CJK text readability & CAS sharpening for Echoes of Wisdom
+chain=DDS_TextSharpen_EOW.fx|DDS_TextSharpen_EOW|TextSharpness=1.20,SceneSharpness=0.30,StrokeContrast=0.24,HaloClamp=0.06
