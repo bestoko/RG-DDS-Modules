@@ -2,7 +2,7 @@
 
 简体中文 · [English](README_EN.md)
 
-为 **ANBERNIC RG DDS** 制作的双屏主题、电源防误触、调色工具、电源菜单、开机动画和 Azahar 简中补全模块。各模块均可单独安装。
+为 **ANBERNIC RG DDS** 制作的双屏主题、电源防误触、调色工具、Google Play 兼容性、电源菜单、开机动画和 Azahar 简中补全模块。各模块均可单独安装。
 
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | [Azahar 简中补全](LSPosed/AzaharCN) | LSPosed | AzaharPlus · Azahar RF | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/azaharcn-v1.0/AzaharCN-v1.0.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
+| [DDS-PlayDS](KernelSU\DDS-PlayDS/README.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | 旷野之息 · 王国之泪 · 暗黑破坏神 III | [目录下载](DDS-Eden-Duo-Companions) |
 
@@ -94,6 +95,12 @@
 - 菜单和 WebUI 跟随系统语言，中文系统显示中文，其他语言显示英文。WebUI 可安全预览双屏菜单，不执行电源操作。主菜单或 WebUI 双按 B 或按 X 退出，子页面按 B 返回。
 - 模块会独占电源键，组合键行为可能变化。请先停用其他接管电源键的功能。停用本模块并重启可恢复系统行为。
 - 高级重启目标取决于固件。**EDL 可能导致持续黑屏并需要专用工具恢复。** 已验证菜单预览与按键导航，未逐项实测关机、休眠和高级重启。
+
+## DDS-PlayDS
+
+`dds_playds` · [v2.0](KernelSU\DDS-PlayDS/README.md)
+
+新增手柄声明，保留定位和摄像头声明，改善 Google Play 对 RG DDS 的兼容性判断。声明对所有应用生效，无法提供真实摄像头或 GPS。依赖这些硬件的应用仍可能无法运行。
 
 ## DDS 3DS Boot
 

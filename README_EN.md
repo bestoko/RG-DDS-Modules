@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · English
 
-Themes, power-key accidental press guard, color controls, a power menu, a dual-screen boot animation and Simplified Chinese translations for Azahar for the **ANBERNIC RG DDS**. Install any module independently.
+Themes, power-key accidental press guard, color controls, Google Play compatibility, a power menu, a dual-screen boot animation and Simplified Chinese translations for Azahar for the **ANBERNIC RG DDS**. Install any module independently.
 
 | Module | Framework | Target | Download |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@ Themes, power-key accidental press guard, color controls, a power menu, a dual-s
 | [AzaharCN](LSPosed/AzaharCN) | LSPosed | AzaharPlus · Azahar RF | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/azaharcn-v1.0/AzaharCN-v1.0.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
+| [DDS-PlayDS](KernelSU\DDS-PlayDS/README_EN.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README_EN.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | BotW · TotK · Diablo III | [Browse files](DDS-Eden-Duo-Companions) |
 
@@ -94,6 +95,12 @@ Install the ZIP in KernelSU and reboot. With the main user unlocked, lid open an
 - Both the menu and WebUI use Chinese for Chinese system locales and English otherwise. Preview the dual-screen menu from the WebUI without triggering power actions. Press B twice or X to exit the main menu or WebUI. B goes back on subpages.
 - The module takes exclusive control of the power key. Button combinations may behave differently. Disable other power-key handlers first. Disable this module and reboot to restore stock behavior.
 - Advanced reboot targets depend on the firmware. **EDL may leave the screen black and require special recovery tools.** Menu previews and navigation were tested. Sleep, shutdown and advanced reboot targets were not individually verified.
+
+## DDS-PlayDS
+
+`dds_playds` · [v2.0](KernelSU\DDS-PlayDS/README_EN.md)
+
+Adds the gamepad declaration and keeps the location and camera declarations to improve Google Play compatibility on RG DDS. These declarations affect all apps. They do not provide a working camera or GPS. Apps that require physical hardware may still fail.
 
 ## DDS 3DS Boot
 

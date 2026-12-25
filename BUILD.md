@@ -26,3 +26,13 @@ Use Windows, PowerShell 7, JDK 17 or newer, Android SDK Platform 36 and Build To
 Run the corresponding command in the table from the repository root. A locally signed APK cannot replace an app signed with a different certificate.
 
 The first Power build pulls the system libc.so from an authorized RG DDS via ADB for linking. Install clang and lld in your default WSL distribution. Locally built packages can have different checksums.
+
+## DDS-PlayDS
+
+使用 Python 3 打包，无需 Android SDK。 / Build with Python 3. No Android SDK required.
+
+```sh
+python KernelSU/DDS-PlayDS/pack.py
+```
+
+输出目录 / Output directory — `KernelSU/DDS-PlayDS/out/`
