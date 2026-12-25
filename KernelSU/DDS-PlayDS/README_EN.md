@@ -4,6 +4,8 @@
 
 Adds the gamepad declaration and keeps the location and camera declarations to improve Google Play compatibility on RG DDS. These declarations affect all apps. They do not provide a working camera or GPS. Apps that require physical hardware may still fail.
 
+**Tested on RG DDS** — After installing the module and rebooting, we used a Google account enrolled in both beta programs to download and install the early access versions of [WatermelonDS](https://github.com/SapphireRhodonite/WatermelonDS) and [SeedlessDS](https://github.com/SapphireRhodonite/SeedlessDS) from the Google Play Store.
+
 Install the ZIP in KernelSU Next and reboot. Install directly over v1 to upgrade. If Play still reports incompatibility, clear only the Play Store cache and reopen it. Disable or uninstall the module and reboot to revert the declarations.
 
 Defaults include gamepad, location, network location, any camera, rear camera and autofocus. To customize, edit `/data/adb/dds_playds.conf` as root (UTF-8, LF, one setting per line), reinstall the ZIP and reboot.

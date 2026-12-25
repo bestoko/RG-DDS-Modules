@@ -4,6 +4,8 @@
 
 新增手柄声明，保留定位和摄像头声明，改善 Google Play 对 RG DDS 的兼容性判断。声明对所有应用生效，无法提供真实摄像头或 GPS。依赖这些硬件的应用仍可能无法运行。
 
+**RG DDS 实测**：安装模块并重启后，已加入对应测试计划的账号可通过 Google Play 商店正常下载并安装 [WatermelonDS](https://github.com/SapphireRhodonite/WatermelonDS) 和 [SeedlessDS](https://github.com/SapphireRhodonite/SeedlessDS) 的抢先体验版。
+
 在 KernelSU Next 中安装 ZIP 并重启。v1 用户可直接覆盖升级。若商店仍显示不兼容，可仅清除 Google Play 商店缓存后重新打开。停用或卸载模块并重启即可撤销声明。
 
 默认声明手柄、定位、网络定位、任意摄像头、后置摄像头和自动对焦。可用 root 编辑 `/data/adb/dds_playds.conf`（UTF-8、LF，每行一项），再重新安装 ZIP 并重启。

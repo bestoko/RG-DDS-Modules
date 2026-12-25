@@ -102,6 +102,8 @@
 
 新增手柄声明，保留定位和摄像头声明，改善 Google Play 对 RG DDS 的兼容性判断。声明对所有应用生效，无法提供真实摄像头或 GPS。依赖这些硬件的应用仍可能无法运行。
 
+**RG DDS 实测**：安装模块并重启后，已加入对应测试计划的账号可通过 Google Play 商店正常下载并安装 [WatermelonDS](https://github.com/SapphireRhodonite/WatermelonDS) 和 [SeedlessDS](https://github.com/SapphireRhodonite/SeedlessDS) 的抢先体验版。
+
 ## DDS 3DS Boot
 
 [下载 DDS-3DSBoot-v1.0.zip](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) · [安装与卸载](KernelSU/DDS-3DSBoot/README.md)
