@@ -2,12 +2,13 @@
 
 [简体中文](README.md) · English
 
-Themes, power-key accidental press guard, color controls, Google Play compatibility, a power menu, a dual-screen boot animation and Simplified Chinese translations for Azahar for the **ANBERNIC RG DDS**. Install any module independently.
+Themes, gamepad focus recovery, power-key accidental press guard, color controls, Google Play compatibility, a power menu, a dual-screen boot animation and Simplified Chinese translations for Azahar for the **ANBERNIC RG DDS**. Install any module independently.
 
 | Module | Framework | Target | Download |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.2/DDS-Themes-v1.4.2.apk) |
 | [DDS-PowerGuard](LSPosed/DDS-PowerGuard) | LSPosed | RG DDS · Android 16 · System Framework (`android`) | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-powerguard-v1.0/DDS-PowerGuard-v1.0.apk) |
+| [DDS-Focus](LSPosed\DDS-Focus/README_EN.md) | LSPosed | RGCubeCS 1.0.41_261211 | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-focus-v1.0/DDS-Focus-v1.0.apk) |
 | [AzaharCN](LSPosed/AzaharCN) | LSPosed | AzaharPlus · Azahar RF | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/azaharcn-v1.0/AzaharCN-v1.0.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
@@ -61,6 +62,14 @@ Adds a Quick Settings tile that ignores accidental **short-press Power sleep whi
 2. Select only **System Framework** (`android`) and reboot.
 3. Open **DDS-PowerGuard** to confirm the module is active, then tap **Add Quick Settings Tile** (or manually drag the **PowerGuard** tile into Quick Settings).
 4. Toggle the tile on before playing and tap again afterward to restore stock behavior.
+
+## DDS-Focus
+
+`io.github.bestoko.dds.focus` · [Installation and usage](LSPosed\DDS-Focus/README_EN.md)
+
+After you touch and close the lower-screen quick menu, the D-pad and confirm button can control the launcher behind the game. DDS-Focus returns gamepad input to the upper screen when the same apps are still open.
+
+Install the APK, enable **DDS-Focus** in LSPosed or Vector, select only **RGCubeCS** (`com.anbernic.control`), then reboot. No configuration is needed.
 
 ## DDS-Color
 

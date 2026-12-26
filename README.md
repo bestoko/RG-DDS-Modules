@@ -2,12 +2,13 @@
 
 简体中文 · [English](README_EN.md)
 
-为 **ANBERNIC RG DDS** 制作的双屏主题、电源防误触、调色工具、Google Play 兼容性、电源菜单、开机动画和 Azahar 简中补全模块。各模块均可单独安装。
+为 **ANBERNIC RG DDS** 制作的双屏主题、手柄焦点恢复、电源防误触、调色工具、Google Play 兼容性、电源菜单、开机动画和 Azahar 简中补全模块。各模块均可单独安装。
 
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.2/DDS-Themes-v1.4.2.apk) |
 | [DDS-PowerGuard](LSPosed/DDS-PowerGuard) | LSPosed | RG DDS · Android 16 · 系统框架 (`android`) | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-powerguard-v1.0/DDS-PowerGuard-v1.0.apk) |
+| [DDS-Focus](LSPosed\DDS-Focus/README.md) | LSPosed | RGCubeCS 1.0.41_261211 | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-focus-v1.0/DDS-Focus-v1.0.apk) |
 | [Azahar 简中补全](LSPosed/AzaharCN) | LSPosed | AzaharPlus · Azahar RF | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/azaharcn-v1.0/AzaharCN-v1.0.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
@@ -61,6 +62,14 @@
 2. 作用域只选 **系统框架**（`android`），然后重启掌机。
 3. 打开 **DDS-PowerGuard** 确认模块已激活，点击 **添加到下拉磁贴**（或从下拉编辑栏手动拖入 **电源防误触** 磁贴）。
 4. 游玩前下拉点亮磁贴即可忽略亮屏短按，游玩后再次点击磁贴恢复。
+
+## DDS-Focus
+
+`io.github.bestoko.dds.focus` · [安装与使用说明](LSPosed\DDS-Focus/README.md)
+
+在下屏触摸并关闭安伯尼克快捷菜单后，方向键和确认键有时会操作游戏背后的桌面，甚至误开其他应用。DDS-Focus 会在两屏前台任务未变时，将手柄输入还给上屏游戏。
+
+安装 APK，在 LSPosed 或 Vector 中启用 **DDS-Focus**，作用域只勾选 **RGCubeCS**（`com.anbernic.control`），重启掌机即可，无需设置。
 
 ## DDS-Color
 

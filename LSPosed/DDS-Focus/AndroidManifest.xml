@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="io.github.bestoko.dds.focus" android:versionCode="1" android:versionName="1.0">
+<uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35"/>
+<application android:label="DDS-Focus" android:hasCode="true" android:allowBackup="false">
+<meta-data android:name="xposedmodule" android:value="true"/>
+<meta-data android:name="xposeddescription" android:value="RG DDS · 关闭下屏快捷菜单后恢复上屏手柄焦点 (RGCubeCS 1.0.41_261211)"/>
+<meta-data android:name="xposedminversion" android:value="82"/>
+<meta-data android:name="xposedscope" android:resource="@array/scope"/></application></manifest>
