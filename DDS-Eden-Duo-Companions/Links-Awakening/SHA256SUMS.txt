@@ -1,4 +1,5 @@
-1034ae401c0fa85b7f05615a86194331f6b4535379d9c13ab1b9cef01aaae5b2  config/custom/01006BB00C6F0000.ini
+64cb91664d86daff0a0fa810a8c6ee280b5b6be27724dbe0aa631255d98e8055  config/custom/01006BB00C6F0000.ini
+b12413841f3647c0f74faa6b2c7bdc330985c441bd13d14e1fc5043b6b3533cc  load/01006BB00C6F0000/No-DOF-Blur/romfs/region_common/shader/postprocess.bfsha
 05f81b127eed7881b81ce7df3d7e5dfda0171bcc1d9518b735434af87eeed707  post_presets/DDS_TextSharpen_LA.fxp
 a0e9058dc31869706b779aaa4487dc15c1999446bb2a0718558513d1d6cc5c76  post_shaders/DDS_TextSharpen_LA.fx
-a7237a6c9d2bbceffbc511c9881f5c525400c70a810cb38133cd55e05e23beb8  塞尔达传说 织梦岛（伴侣 1.0.0+4x3.3.1440.1 简中修复）.dsmod.zip
+72b5a5fa4d37d341cb3c8ff3588f8cb4ed5ff0faad0b03362913140172bfab90  塞尔达传说 织梦岛（伴侣 1.0.0+4x3.3.1440.1 简中修复）.dsmod.zip
