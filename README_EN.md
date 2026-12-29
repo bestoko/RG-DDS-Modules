@@ -14,7 +14,7 @@ Themes, gamepad focus recovery, power-key accidental press guard, color controls
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 | [DDS-PlayDS](KernelSU\DDS-PlayDS/README_EN.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README_EN.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
-| [Ace Attorney 4–6 HD Text](3DS-Ace-Attorney-HD) | Azahar Plus | 3DS Chinese fan translations · RG DDS | [Downloads and setup](3DS-Ace-Attorney-HD#english) |
+| [Azahar 3DS Patches](Azahar-3DS-Patches) | Azahar Plus | Ace Attorney 4–6 · HD Chinese text | [Downloads and setup](Azahar-3DS-Patches/Ace-Attorney#english) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | BotW · TotK · Diablo III | [Browse files](DDS-Eden-Duo-Companions) |
 
 Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Modules/releases). Each release includes SHA-256 checksums. GitHub’s automatic source archives are for developers.
@@ -126,6 +126,16 @@ The 3DS logo appears on the top screen as red waves sweep past it. The Nintendo 
 
 > **Why the ANBERNIC logo still appears**
 > UEFI draws the first logo before Android and KernelSU start. DDS 3DS Boot covers only the Android boot animation. **Replacing the logo directly in the signed UEFI firmware can prevent the device from booting.** Do not flash UEFI for this module.
+
+## Ace Attorney 4–6 · RG DDS screenshots
+
+Azahar Plus at 3× internal resolution. Only custom textures were toggled. Click an image for the original PNG.
+
+| Game | Patch off | Patch on |
+| --- | --- | --- |
+| **4**<br>Dialogue | [![AA4 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-off.png) | [![AA4 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-on.png) |
+| **5**<br>Dialogue | [![AA5 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-off.png) | [![AA5 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-on.png) |
+| **6**<br>Settings | [![AA6 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-off.png) | [![AA6 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-on.png) |
 
 ## DDS-Eden-Duo-Companions
 

@@ -6,9 +6,19 @@
 
 | 游戏 | Title ID | 下载 ZIP |
 | --- | --- | --- |
-| 逆转裁判 4 | `00040000001B9E00` | [AA4-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/3DS-Ace-Attorney-HD/AA4-HD-Text.zip) · 2.8 MiB |
-| 逆转裁判 5 | `00040000000BAA00` | [AA5-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/3DS-Ace-Attorney-HD/AA5-HD-Text.zip) · 19.3 MiB |
-| 逆转裁判 6 | `0004000000166A00` | [AA6-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/3DS-Ace-Attorney-HD/AA6-HD-Text.zip) · 23.6 MiB |
+| 逆转裁判 4 | `00040000001B9E00` | [AA4-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/Azahar-3DS-Patches/Ace-Attorney/AA4-HD-Text.zip) · 2.8 MiB |
+| 逆转裁判 5 | `00040000000BAA00` | [AA5-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/Azahar-3DS-Patches/Ace-Attorney/AA5-HD-Text.zip) · 19.3 MiB |
+| 逆转裁判 6 | `0004000000166A00` | [AA6-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/Azahar-3DS-Patches/Ace-Attorney/AA6-HD-Text.zip) · 23.6 MiB |
+
+## 逆转裁判 4、5、6 · RG DDS 实机对比
+
+Azahar Plus，3 倍内部分辨率。每组仅切换自定义纹理，点击图片可查看原始 PNG。
+
+| 游戏 | 关闭补丁 · Before | 开启补丁 · After |
+| --- | --- | --- |
+| **4**<br>上屏对白 | [![AA4 · off](screenshots/AA4-off.png)](screenshots/AA4-off.png) | [![AA4 · on](screenshots/AA4-on.png)](screenshots/AA4-on.png) |
+| **5**<br>上屏对白 | [![AA5 · off](screenshots/AA5-off.png)](screenshots/AA5-off.png) | [![AA5 · on](screenshots/AA5-on.png)](screenshots/AA5-on.png) |
+| **6**<br>下屏设置 | [![AA6 · off](screenshots/AA6-off.png)](screenshots/AA6-off.png) | [![AA6 · on](screenshots/AA6-on.png)](screenshots/AA6-on.png) |
 
 ## 安装与还原
 
