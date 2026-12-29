@@ -13,6 +13,7 @@
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 | [DDS-PlayDS](KernelSU\DDS-PlayDS/README.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
+| [DDS USB Guard](KernelSU/DDS-USB-Guard/README.md) | KernelSU | RG DDS · KernelSU Next · USB 2.0 SDP | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
 | [Azahar 3DS 游戏补丁](Azahar-3DS-Patches) | Azahar Plus | 逆转裁判 4、5、6 · 高清文字 | [分作下载与安装](Azahar-3DS-Patches/Ace-Attorney) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | 15 款 Switch 游戏（伴侣包简中/4:3 修复 + 文本锐化） | [目录下载](DDS-Eden-Duo-Companions) |
@@ -113,6 +114,12 @@
 新增手柄声明，保留定位和摄像头声明，改善 Google Play 对 RG DDS 的兼容性判断。声明对所有应用生效，无法提供真实摄像头或 GPS。依赖这些硬件的应用仍可能无法运行。
 
 **RG DDS 实测**：安装模块并重启后，已加入对应测试计划的账号可通过 Google Play 商店正常下载并安装 [WatermelonDS](https://github.com/SapphireRhodonite/WatermelonDS) 和 [SeedlessDS](https://github.com/SapphireRhodonite/SeedlessDS) 的抢先体验版。
+
+## DDS USB Guard
+
+[v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) · [安装说明](KernelSU/DDS-USB-Guard/README.md)
+
+RG DDS 连接电脑后，如果 USB 2.0 标准数据口已完成配置，掌机输入限流仍停在 100 mA，模块会尝试调至 500 mA。保留有线 ADB，游戏时仍可能掉电。
 
 ## DDS 3DS Boot
 

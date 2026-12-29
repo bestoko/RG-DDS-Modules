@@ -1,0 +1,6 @@
+id=dds_usb_guard
+name=DDS USB Guard
+version=1.0
+versionCode=1
+author=Local
+description=RG DDS only. Configured USB 2 SDP 100 to 500 mA. Action toggles a one-shot 15 min Azahar sleep timer.

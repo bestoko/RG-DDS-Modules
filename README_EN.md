@@ -13,6 +13,7 @@ Themes, gamepad focus recovery, power-key accidental press guard, color controls
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 | [DDS-PlayDS](KernelSU\DDS-PlayDS/README_EN.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
+| [DDS USB Guard](KernelSU/DDS-USB-Guard/README_EN.md) | KernelSU | RG DDS · KernelSU Next · USB 2.0 SDP | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README_EN.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
 | [Azahar 3DS Patches](Azahar-3DS-Patches) | Azahar Plus | Ace Attorney 4–6 · HD Chinese text | [Downloads and setup](Azahar-3DS-Patches/Ace-Attorney#english) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | BotW · TotK · Diablo III | [Browse files](DDS-Eden-Duo-Companions) |
@@ -113,6 +114,12 @@ Install the ZIP in KernelSU and reboot. With the main user unlocked, lid open an
 Adds the gamepad declaration and keeps the location and camera declarations to improve Google Play compatibility on RG DDS. These declarations affect all apps. They do not provide a working camera or GPS. Apps that require physical hardware may still fail.
 
 **Tested on RG DDS** — After installing the module and rebooting, we used a Google account enrolled in both beta programs to download and install the early access versions of [WatermelonDS](https://github.com/SapphireRhodonite/WatermelonDS) and [SeedlessDS](https://github.com/SapphireRhodonite/SeedlessDS) from the Google Play Store.
+
+## DDS USB Guard
+
+[v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) · [Installation guide](KernelSU/DDS-USB-Guard/README_EN.md)
+
+On RG DDS, restores a 500 mA input limit when a configured USB 2.0 standard data connection stays at 100 mA. Keeps wired ADB available. The battery can still drain during gameplay.
 
 ## DDS 3DS Boot
 
