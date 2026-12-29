@@ -1,0 +1,30 @@
+# 逆转裁判 4、5、6 · 3DS 高清文字补丁
+
+[English](#english) · [SHA-256 校验值](SHA256SUMS.txt)
+
+在 RG DDS 的 Azahar Plus 上测试，适用于下表对应的 3DS 汉化版。每作可单独安装，不需要 Root。补丁只包含替换纹理和加载配置，保留原版人物立绘和场景背景。
+
+| 游戏 | Title ID | 下载 ZIP |
+| --- | --- | --- |
+| 逆转裁判 4 | `00040000001B9E00` | [AA4-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/3DS-Ace-Attorney-HD/AA4-HD-Text.zip) · 2.8 MiB |
+| 逆转裁判 5 | `00040000000BAA00` | [AA5-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/3DS-Ace-Attorney-HD/AA5-HD-Text.zip) · 19.3 MiB |
+| 逆转裁判 6 | `0004000000166A00` | [AA6-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/3DS-Ace-Attorney-HD/AA6-HD-Text.zip) · 23.6 MiB |
+
+## 安装与还原
+
+1. 退出游戏，下载对应的 ZIP 并解压。如果模拟器用户目录下已有同一 Title ID 的纹理包，先把旧文件夹移到别处备份。
+2. 将解压出的 `load` 文件夹合并到 Azahar Plus 当前使用的用户目录。保留其他游戏的文件。以《逆转裁判 4》为例，安装后应能找到 `Azahar_User_Folder/load/textures/00040000001B9E00/pack.json`。
+3. 在模拟器图形设置中开启「使用自定义纹理」（Use Custom Textures），重新启动游戏。RG DDS 实测使用 3 倍内部分辨率。
+4. 如需还原，退出游戏，将对应 Title ID 的文件夹移出 `load/textures`，再放回之前的备份。
+
+## 覆盖范围
+
+补丁处理了对白、标点、人名、菜单、存档界面，以及人物资料和证物说明使用的字库。《5》《6》部分字形和按钮沿用原图放大，以保留字形和排版。已抽查菜单和剧情对白，尚未逐章核验。过场视频及背景中直接绘制的文字保留原样。
+
+如果未生效，先检查目录是否多套了一层，再核对 Title ID。同一游戏的不同汉化版本可能使用不同的纹理，即使 ID 一致也可能只加载部分补丁。
+
+## English
+
+Download the ZIP for your game from the table above. These custom textures were tested with Chinese fan translations on RG DDS using Azahar Plus. They improve dialogue, punctuation, names, menus, save screens and fonts used for profiles and evidence. Character art and backgrounds stay unchanged. Testing covered selected scenes and menus. Other translation builds may use different texture hashes.
+
+Close the game and back up any existing texture folder for its Title ID. Extract the ZIP and merge `load` into your Azahar user directory. Check that `load/textures/<Title ID>/pack.json` exists. Enable **Use Custom Textures** and restart the game. We tested at 3× internal resolution. To uninstall, move the matching Title ID folder out of `load/textures` and restore your backup.
