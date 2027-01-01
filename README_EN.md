@@ -16,7 +16,7 @@ Themes, gamepad focus recovery, power-key accidental press guard, color controls
 | [DDS USB Guard](KernelSU/DDS-USB-Guard/README_EN.md) | KernelSU | RG DDS · KernelSU Next · USB 2.0 SDP | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) |
 | [DDS C2C USB Fix](KernelSU/DDS-C2C-USB-Fix/README_EN.md) | KernelSU | RG DDS · KernelSU Next · Non-PD USB-C hosts | [v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-c2c-usb-fix-v1.1/DDS-C2C-USB-Fix-v1.1.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README_EN.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
-| [Azahar 3DS Patches](Azahar-3DS-Patches) | Azahar Plus | Ace Attorney 4–6 · HD Chinese text | [Downloads and setup](Azahar-3DS-Patches/Ace-Attorney#english) |
+| [Azahar 3DS Patches](Azahar-3DS-Patches) | Azahar Plus | Ace Attorney Trilogy & 4–6 · HD Chinese text | [Downloads and setup](Azahar-3DS-Patches/Ace-Attorney#english) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | BotW · TotK · Diablo III | [Browse files](DDS-Eden-Duo-Companions) |
 
 Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Modules/releases). Each release includes SHA-256 checksums. GitHub’s automatic source archives are for developers.
@@ -141,12 +141,14 @@ The 3DS logo appears on the top screen as red waves sweep past it. The Nintendo 
 > **Why the ANBERNIC logo still appears**
 > UEFI draws the first logo before Android and KernelSU start. DDS 3DS Boot covers only the Android boot animation. **Replacing the logo directly in the signed UEFI firmware can prevent the device from booting.** Do not flash UEFI for this module.
 
-## Ace Attorney 4–6 · RG DDS screenshots
+## Ace Attorney Trilogy & 4–6 · RG DDS screenshots
 
 Azahar Plus at 3× internal resolution. Only custom textures were toggled. Click an image for the original PNG.
 
 | Game | Patch off | Patch on |
 | --- | --- | --- |
+| **Trilogy**<br>Dialogue | [![AA123 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-off.png) | [![AA123 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-on.png) |
+| **Trilogy**<br>Evidence | [![AA123-record · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-record-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-record-off.png) | [![AA123-record · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-record-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-record-on.png) |
 | **4**<br>Dialogue | [![AA4 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-off.png) | [![AA4 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-on.png) |
 | **5**<br>Dialogue | [![AA5 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-off.png) | [![AA5 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-on.png) |
 | **6**<br>Settings | [![AA6 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-off.png) | [![AA6 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-on.png) |

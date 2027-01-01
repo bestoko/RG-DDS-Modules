@@ -16,7 +16,7 @@
 | [DDS USB Guard](KernelSU/DDS-USB-Guard/README.md) | KernelSU | RG DDS · KernelSU Next · USB 2.0 SDP | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) |
 | [DDS C2C USB Fix](KernelSU/DDS-C2C-USB-Fix/README.md) | KernelSU | RG DDS · KernelSU Next · 无 PD 的 USB-C 主机 | [v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-c2c-usb-fix-v1.1/DDS-C2C-USB-Fix-v1.1.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
-| [Azahar 3DS 游戏补丁](Azahar-3DS-Patches) | Azahar Plus | 逆转裁判 4、5、6 · 高清文字 | [分作下载与安装](Azahar-3DS-Patches/Ace-Attorney) |
+| [Azahar 3DS 游戏补丁](Azahar-3DS-Patches) | Azahar Plus | 逆转裁判 123 合集、4、5、6 · 高清文字 | [分作下载与安装](Azahar-3DS-Patches/Ace-Attorney) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | 15 款 Switch 游戏（伴侣包简中/4:3 修复 + 文本锐化） | [目录下载](DDS-Eden-Duo-Companions) |
 
 从 [Releases](https://github.com/bestoko/RG-DDS-Modules/releases) 下载上表中的 APK 或模块 ZIP。逆转裁判高清文字补丁请从表中对应目录下载。GitHub 自动生成的 Source code 压缩包不能直接安装。每个版本附带 SHA-256 校验文件。
@@ -141,12 +141,14 @@ RG DDS 连接电脑后，如果 USB 2.0 标准数据口已完成配置，掌机�
 > **为什么开机时仍会看到 ANBERNIC？**
 > 通电后的首屏由 UEFI 绘制，此时 Android 和 KernelSU 尚未启动。模块只能覆盖 Android 开机动画。**直接替换 UEFI 分区内的 Logo 可能导致固件校验失败，设备无法启动。** 安装本模块无需刷写 UEFI。
 
-## 逆转裁判 4、5、6 · RG DDS 实机对比
+## 逆转裁判 123 合集、4、5、6 · RG DDS 实机对比
 
 Azahar Plus，3 倍内部分辨率。每组仅切换自定义纹理，点击图片可查看原始 PNG。
 
 | 游戏 | 关闭补丁 · Before | 开启补丁 · After |
 | --- | --- | --- |
+| **123 合集**<br>上屏对白 | [![AA123 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-off.png) | [![AA123 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-on.png) |
+| **123 合集**<br>证物说明 | [![AA123-record · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-record-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-record-off.png) | [![AA123-record · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-record-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA123-record-on.png) |
 | **4**<br>上屏对白 | [![AA4 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-off.png) | [![AA4 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA4-on.png) |
 | **5**<br>上屏对白 | [![AA5 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-off.png) | [![AA5 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA5-on.png) |
 | **6**<br>下屏设置 | [![AA6 · off](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-off.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-off.png) | [![AA6 · on](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-on.png)](Azahar-3DS-Patches/Ace-Attorney/screenshots/AA6-on.png) |
