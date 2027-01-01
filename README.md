@@ -14,6 +14,7 @@
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 | [DDS-PlayDS](KernelSU\DDS-PlayDS/README.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
 | [DDS USB Guard](KernelSU/DDS-USB-Guard/README.md) | KernelSU | RG DDS · KernelSU Next · USB 2.0 SDP | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) |
+| [DDS C2C USB Fix](KernelSU/DDS-C2C-USB-Fix/README.md) | KernelSU | RG DDS · KernelSU Next · 无 PD 的 USB-C 主机 | [v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-c2c-usb-fix-v1.1/DDS-C2C-USB-Fix-v1.1.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
 | [Azahar 3DS 游戏补丁](Azahar-3DS-Patches) | Azahar Plus | 逆转裁判 4、5、6 · 高清文字 | [分作下载与安装](Azahar-3DS-Patches/Ace-Attorney) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | 15 款 Switch 游戏（伴侣包简中/4:3 修复 + 文本锐化） | [目录下载](DDS-Eden-Duo-Companions) |
@@ -120,6 +121,12 @@
 [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) · [安装说明](KernelSU/DDS-USB-Guard/README.md)
 
 RG DDS 连接电脑后，如果 USB 2.0 标准数据口已完成配置，掌机输入限流仍停在 100 mA，模块会尝试调至 500 mA。保留有线 ADB，游戏时仍可能掉电。
+
+## DDS C2C USB Fix
+
+[v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-c2c-usb-fix-v1.1/DDS-C2C-USB-Fix-v1.1.zip) · [安装说明](KernelSU/DDS-C2C-USB-Fix/README.md)
+
+修复 RG DDS 使用双 Type-C（C2C）数据线连接不支持 USB-PD 的电脑主板 C 口时只能充电、无法自动建立 MTP / ADB 连接（甚至触发 Windows 端口重置失败 Code 43）的问题。检测到角色卡在 `none` 后自动切换为 `device` 恢复 USB 3.2 连接；插纯充电头时会自动恢复低功耗状态，不影响 A2C 与 OTG。
 
 ## DDS 3DS Boot
 

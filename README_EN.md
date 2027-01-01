@@ -14,6 +14,7 @@ Themes, gamepad focus recovery, power-key accidental press guard, color controls
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
 | [DDS-PlayDS](KernelSU\DDS-PlayDS/README_EN.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
 | [DDS USB Guard](KernelSU/DDS-USB-Guard/README_EN.md) | KernelSU | RG DDS · KernelSU Next · USB 2.0 SDP | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) |
+| [DDS C2C USB Fix](KernelSU/DDS-C2C-USB-Fix/README_EN.md) | KernelSU | RG DDS · KernelSU Next · Non-PD USB-C hosts | [v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-c2c-usb-fix-v1.1/DDS-C2C-USB-Fix-v1.1.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README_EN.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
 | [Azahar 3DS Patches](Azahar-3DS-Patches) | Azahar Plus | Ace Attorney 4–6 · HD Chinese text | [Downloads and setup](Azahar-3DS-Patches/Ace-Attorney#english) |
 | [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | BotW · TotK · Diablo III | [Browse files](DDS-Eden-Duo-Companions) |
@@ -120,6 +121,12 @@ Adds the gamepad declaration and keeps the location and camera declarations to i
 [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) · [Installation guide](KernelSU/DDS-USB-Guard/README_EN.md)
 
 On RG DDS, restores a 500 mA input limit when a configured USB 2.0 standard data connection stays at 100 mA. Keeps wired ADB available. The battery can still drain during gameplay.
+
+## DDS C2C USB Fix
+
+[v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-c2c-usb-fix-v1.1/DDS-C2C-USB-Fix-v1.1.zip) · [Installation guide](KernelSU/DDS-C2C-USB-Fix/README_EN.md)
+
+Fixes RG DDS charging-only / no MTP or ADB (and Windows Code 43 port reset failure) when connected via a USB-C to USB-C (C2C) cable to a non-PD desktop motherboard Type-C port. Automatically switches stuck `usb_role=none` to `device` for USB 3.2 enumeration and reverts to low-power mode on wall chargers without affecting A2C or OTG.
 
 ## DDS 3DS Boot
 
