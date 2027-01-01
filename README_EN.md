@@ -2,24 +2,27 @@
 
 [简体中文](README.md) · English
 
+> [!IMPORTANT]
+> **All KernelSU and LSPosed modules in this repository require root access.** To root your RG DDS, follow the [RG-DDS-Root guide](https://github.com/bestoko/RG-DDS-Root).
+
 Themes, gamepad focus recovery, power-key accidental press guard, color controls, Google Play compatibility, a power menu, a dual-screen boot animation and Simplified Chinese translations for Azahar for the **ANBERNIC RG DDS**. Install any module independently.
 
 | Module | Framework | Target | Download |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.2/DDS-Themes-v1.4.2.apk) |
 | [DDS-PowerGuard](LSPosed/DDS-PowerGuard) | LSPosed | RG DDS · Android 16 · System Framework (`android`) | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-powerguard-v1.0/DDS-PowerGuard-v1.0.apk) |
-| [DDS-Focus](LSPosed\DDS-Focus/README_EN.md) | LSPosed | RGCubeCS 1.0.41_261211 | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-focus-v1.0/DDS-Focus-v1.0.apk) |
+| [DDS-Focus](LSPosed/DDS-Focus/README_EN.md) | LSPosed | RGCubeCS 1.0.41_261211 | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-focus-v1.0/DDS-Focus-v1.0.apk) |
 | [AzaharCN](LSPosed/AzaharCN) | LSPosed | AzaharPlus · Azahar RF | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/azaharcn-v1.0/AzaharCN-v1.0.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
-| [DDS-PlayDS](KernelSU\DDS-PlayDS/README_EN.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
+| [DDS-PlayDS](KernelSU/DDS-PlayDS/README_EN.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
 | [DDS USB Guard](KernelSU/DDS-USB-Guard/README_EN.md) | KernelSU | RG DDS · KernelSU Next · USB 2.0 SDP | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) |
 | [DDS C2C USB Fix](KernelSU/DDS-C2C-USB-Fix/README_EN.md) | KernelSU | RG DDS · KernelSU Next · Non-PD USB-C hosts | [v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-c2c-usb-fix-v1.1/DDS-C2C-USB-Fix-v1.1.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README_EN.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
 | [Azahar 3DS Patches](Azahar-3DS-Patches) | Azahar Plus | Ace Attorney Trilogy & 4–6 · HD Chinese text | [Downloads and setup](Azahar-3DS-Patches/Ace-Attorney#english) |
-| [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | BotW · TotK · Diablo III | [Browse files](DDS-Eden-Duo-Companions) |
+| [DDS-Eden-Duo-Companions](DDS-Eden-Duo-Companions) | Eden Duo | 15 Switch games · Simplified Chinese, 4:3 fixes and text sharpening | [Browse files](DDS-Eden-Duo-Companions) |
 
-Use the APK or module ZIP in [Releases](https://github.com/bestoko/RG-DDS-Modules/releases). Each release includes SHA-256 checksums. GitHub’s automatic source archives are for developers.
+Download APKs and module ZIPs from [Releases](https://github.com/bestoko/RG-DDS-Modules/releases). Each release includes SHA-256 checksums. Download the Ace Attorney HD text packs from the game folder linked above. GitHub’s automatic source archives cannot be installed directly.
 
 ## DDS-Themes
 
@@ -68,9 +71,9 @@ Adds a Quick Settings tile that ignores accidental **short-press Power sleep whi
 
 ## DDS-Focus
 
-`io.github.bestoko.dds.focus` · [Installation and usage](LSPosed\DDS-Focus/README_EN.md)
+`io.github.bestoko.dds.focus` · [Installation and usage](LSPosed/DDS-Focus/README_EN.md)
 
-After you touch and close the lower-screen quick menu, the D-pad and confirm button can control the launcher behind the game. DDS-Focus returns gamepad input to the upper screen when the same apps are still open.
+After you touch and close the lower-screen quick menu, the D-pad and confirm button can control the launcher behind the game and even open another app. DDS-Focus returns input to the upper-screen game if the foreground tasks on both screens are unchanged.
 
 Install the APK, enable **DDS-Focus** in LSPosed or Vector, select only **RGCubeCS** (`com.anbernic.control`), then reboot. No configuration is needed.
 
@@ -110,7 +113,7 @@ Install the ZIP in KernelSU and reboot. With the main user unlocked, lid open an
 
 ## DDS-PlayDS
 
-`dds_playds` · [v2.0](KernelSU\DDS-PlayDS/README_EN.md)
+`dds_playds` · [v2.0](KernelSU/DDS-PlayDS/README_EN.md)
 
 Adds the gamepad declaration and keeps the location and camera declarations to improve Google Play compatibility on RG DDS. These declarations affect all apps. They do not provide a working camera or GPS. Apps that require physical hardware may still fail.
 
@@ -120,7 +123,7 @@ Adds the gamepad declaration and keeps the location and camera declarations to i
 
 [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) · [Installation guide](KernelSU/DDS-USB-Guard/README_EN.md)
 
-On RG DDS, restores a 500 mA input limit when a configured USB 2.0 standard data connection stays at 100 mA. Keeps wired ADB available. The battery can still drain during gameplay.
+On RG DDS, tries to restore a 500 mA input limit when a configured USB 2.0 standard data connection stays at 100 mA. Keeps wired ADB available. The battery can still drain during gameplay.
 
 ## DDS C2C USB Fix
 
@@ -155,18 +158,27 @@ Azahar Plus at 3× internal resolution. Only custom textures were toggled. Click
 
 ## DDS-Eden-Duo-Companions
 
-Completed Simplified Chinese dual-screen companion packs and `1200 × 720` small-screen Chinese text enhancement shaders for **Eden Duo** (`dev.igawa6.edenduo`) on **ANBERNIC RG DDS**. Each game folder includes `SHA256SUMS.txt`.
+These 12 folders cover **15 Switch games** for **Eden Duo** (`dev.igawa6.edenduo`) on RG DDS. They include Simplified Chinese translations and 4:3 fixes for lower-screen companion packs, plus Chinese text sharpening and display presets for the `1200 × 720` upper screen. Each folder includes `SHA256SUMS.txt`.
 
-| Game | Title ID | Target | Folder | Companion Localization | Text Enhancement |
+| Game | Title ID | Supported versions | Folder | Companion pack and rendering fixes | Text enhancement |
 | --- | --- | --- | --- | --- | --- |
-| The Legend of Zelda: Breath of the Wild | `01007EF00011E000` | v1.9.0 / v1.6.0 + DLC | [Breath-of-the-Wild](DDS-Eden-Duo-Companions/Breath-of-the-Wild) | 219 missing UI/status strings & 16 DLC shrines localized, 35 quest names fixed | `DDS_TextSharpen_BOTW.fx` (Bicubic + AA off + CJK CAS micro-contrast) |
-| The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | v1.4.3 | [Tears-of-the-Kingdom](DDS-Eden-Duo-Companions/Tears-of-the-Kingdom) | 45 French effect strings localized, 38 raw fish IDs fixed, 15 prologue/variant actor aliases added (incl. Prologue Master Sword & Champion's Leathers) | `DDS_TextSharpen_TOTK.fx` (Bicubic + AA off + Zonai fine-stroke CAS) |
-| Diablo III: Eternal Collection | `01001B300B9BE000` | v2.7.7 / v2.7.6 | [Diablo-III](DDS-Eden-Duo-Companions/Diablo-III) | 543 Simplified Chinese UI, slot, full 7-class stat, difficulty, act, and major area translations added; mistranslated Dexterity/Armor fixed | `DDS_TextSharpen_D3.fx` (Bicubic + AA off + all-color dark-panel lift & stroke reinforcement) |
+| The Legend of Zelda: Breath of the Wild | `01007EF00011E000` | v1.9.0 / v1.6.0 + DLC | [Breath-of-the-Wild](DDS-Eden-Duo-Companions/Breath-of-the-Wild) | Adds 219 Chinese UI and status strings and 16 DLC shrine names. Fixes 35 quest names. The per-game config fixes white water and excessive bloom with `gpu_accuracy=1`, `use_reactive_flushing` and `fix_bloom_effects`. | `DDS_TextSharpen_BOTW.fx` · CAS for fine Chinese strokes |
+| The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | v1.4.3 | [Tears-of-the-Kingdom](DDS-Eden-Duo-Companions/Tears-of-the-Kingdom) | Translates 45 French gear and food effects, fixes 38 fish IDs shown as raw text and adds 15 missing aliases including the prologue Master Sword and Champion’s Leathers. | `DDS_TextSharpen_TOTK.fx` · CAS tuned for thin cyan text |
+| Diablo III: Eternal Collection | `01001B300B9BE000` | v2.7.7 / v2.7.6 | [Diablo-III](DDS-Eden-Duo-Companions/Diablo-III) | Adds 543 official Chinese strings for UI, gear slots, stats across all classes, difficulties, acts and towns. Corrects Dexterity and Armor. | `DDS_TextSharpen_D3.fx` · Brightens dark panels while preserving color and sharpening strokes |
+| Mario Kart 8 Deluxe | `0100152000022000` | v4.0.1 / v4.0.0 / v3.0.3 | [Mario-Kart-8-Deluxe](DDS-Eden-Duo-Companions/Mario-Kart-8-Deluxe) | Rebuilds the `1240 × 1080` layout at `1440 × 1080` (4:3), translates 62 UI strings, changes `USen` to `CNzh` in the `.so` and adds a paged Chinese font with 65,487 glyphs. | `DDS_TextSharpen_MK8.fx` · Sharpens bright UI elements |
+| The Legend of Zelda: Link’s Awakening | `01006BB00C6F0000` | v1.0.1 / v1.0.0 | [Links-Awakening](DDS-Eden-Duo-Companions/Links-Awakening) | Fixes an incorrect English fallback for `CN/CNch` MSBT files. Adds Chinese text for 54 Koholint Island locations and dungeons (2,369 entries) and four page headings. The `load/` folder includes `No-DOF-Blur` to remove tilt-shift blur. | `DDS_TextSharpen_LA.fx` · CAS for fine Chinese strokes |
+| The Legend of Zelda: Echoes of Wisdom | `01008CF01BAAC000` | v1.1.0 | [Echoes-of-Wisdom](DDS-Eden-Duo-Companions/Echoes-of-Wisdom) | The original pack supports official Simplified Chinese and 4:3. Text enhancement only. | `DDS_TextSharpen_EOW.fx` · CAS for fine Chinese strokes |
+| The Binding of Isaac: Afterbirth+ | `010021C000B6A000` | v1.7.9b | [Binding-of-Isaac](DDS-Eden-Duo-Companions/Binding-of-Isaac) | The original `.zh.2` pack supports Simplified Chinese and 4:3. Text enhancement only. | `DDS_TextSharpen_Isaac.fx` · CAS with a brightness boost for dark menus |
+| Kirby’s Return to Dream Land Deluxe | `01006B601380E000` | v1.0.0 | [Kirby-Return-to-Dream-Land-Deluxe](DDS-Eden-Duo-Companions/Kirby-Return-to-Dream-Land-Deluxe) | The original pack supports Simplified Chinese and 4:3. Text enhancement only. | `DDS_TextSharpen_Kirby.fx` · Sharpens bright UI elements |
+| Pokémon Brilliant Diamond / Shining Pearl | `0100000011D90000`<br>`010018E011D92000` | v1.3.0 | [Pokemon-BDSP](DDS-Eden-Duo-Companions/Pokemon-BDSP) | Both original packs support Simplified and Traditional Chinese and 4:3. Text enhancement only for both versions. | `DDS_TextSharpen_BDSP.fx` · CAS for fine Chinese strokes |
+| Pokémon Sword / Shield | `0100ABF008968000`<br>`01008DB008C2C000` | v1.3.2 | [Pokemon-Sword-Shield](DDS-Eden-Duo-Companions/Pokemon-Sword-Shield) | Translates 15 English page headings into Simplified Chinese across both versions. | `DDS_TextSharpen_SwSh.fx` · CAS for fine Chinese strokes |
+| Pokémon Scarlet / Violet | `0100A3D008C5C000`<br>`01008F6008C5E000` | v3.0.1 / v3.0.0 | [Pokemon-Scarlet-Violet](DDS-Eden-Duo-Companions/Pokemon-Scarlet-Violet) | Both original packs support Simplified Chinese and 4:3. Text enhancement only for both versions. | `DDS_TextSharpen_SV.fx` · CAS for fine Chinese strokes |
+| Pokémon Legends: Z-A | `0100F43008C44000` | v2.0.2 | [Pokemon-Legends-ZA](DDS-Eden-Duo-Companions/Pokemon-Legends-ZA) | Replaces 18 French page headings with official Simplified Chinese terms. Enable the **v2.0.2** game update. | `DDS_TextSharpen_ZA.fx` · CAS for fine Chinese strokes |
 
 **Installation and usage**
 
-1. **Install the companion pack**: Download the `*.dsmod.zip` from the game folder and import/enable it in Eden Duo (remove or replace any previous pack for the same title first).
-2. **Install the text enhancement**: Copy and merge `post_shaders/`, `post_presets/`, and `config/custom/` from the game folder into `/sdcard/Android/data/dev.igawa6.edenduo/files/` on the RG DDS.
+1. **Install the lower-screen companion pack** if the folder includes a `*.dsmod.zip`. Remove or replace any existing pack for that game, then import and enable the ZIP in Eden Duo. For text-only folders, skip to step 2.
+2. **Install the text enhancement**: Copy and merge `post_shaders/`, `post_presets/`, and `config/custom/` from the game folder into `/sdcard/Android/data/dev.igawa6.edenduo/files/` on the RG DDS. The presets use Bicubic scaling with SMAA disabled.
 3. **Manual setup (optional)**: To keep your existing per-game `.ini`, copy only `post_shaders/` and `post_presets/`, then long-press the game in Eden Duo → **Per-Game Settings → Graphics**, set Scaling Filter to **Bicubic**, Anti-Aliasing to **None**, and enable the matching `DDS_TextSharpen_*` post-processing preset.
 4. **Tuning**: Adjust `TextSharpness`, `StrokeContrast` / `StrokeBoldness`, and `TextLift` directly in Eden Duo's post-processing menu, or disable the post shader to revert.
 

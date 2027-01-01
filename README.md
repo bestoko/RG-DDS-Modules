@@ -2,17 +2,20 @@
 
 简体中文 · [English](README_EN.md)
 
+> [!IMPORTANT]
+> 本仓库的 **KernelSU 和 LSPosed 模块均需要 Root 权限**。如需为 RG DDS 获取 Root 权限，请参考 [RG-DDS-Root 教程](https://github.com/bestoko/RG-DDS-Root)。
+
 为 **ANBERNIC RG DDS** 制作的双屏主题、手柄焦点恢复、电源防误触、调色工具、Google Play 兼容性、电源菜单、开机动画和 Azahar 简中补全模块。各模块均可单独安装。
 
 | 模块 | 框架 | 适配范围 | 安装包 |
 | --- | --- | --- | --- |
 | [DDS-Themes](LSPosed/DDS-Themes) | LSPosed | RGCubeCS 1.0.41_261211 · versionCode 41 | [v1.4.2 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-themes-v1.4.2/DDS-Themes-v1.4.2.apk) |
 | [DDS-PowerGuard](LSPosed/DDS-PowerGuard) | LSPosed | RG DDS · Android 16 · 系统框架 (`android`) | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-powerguard-v1.0/DDS-PowerGuard-v1.0.apk) |
-| [DDS-Focus](LSPosed\DDS-Focus/README.md) | LSPosed | RGCubeCS 1.0.41_261211 | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-focus-v1.0/DDS-Focus-v1.0.apk) |
+| [DDS-Focus](LSPosed/DDS-Focus/README.md) | LSPosed | RGCubeCS 1.0.41_261211 | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-focus-v1.0/DDS-Focus-v1.0.apk) |
 | [Azahar 简中补全](LSPosed/AzaharCN) | LSPosed | AzaharPlus · Azahar RF | [v1.0 APK](https://github.com/bestoko/RG-DDS-Modules/releases/download/azaharcn-v1.0/AzaharCN-v1.0.apk) |
 | [DDS-Color](KernelSU/DDS-Color) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.3.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-color-v1.3.1/DDS-Color-v1.3.1.zip) |
 | [DDS-Power](KernelSU/DDS-Power) | KernelSU | RG DDS · Android 16 · arm64 | [v1.3.4 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-power-v1.3.4/DDS-Power-v1.3.4.zip) |
-| [DDS-PlayDS](KernelSU\DDS-PlayDS/README.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
+| [DDS-PlayDS](KernelSU/DDS-PlayDS/README.md) | KernelSU | RG DDS · Android 16 · KernelSU Next | [v2.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-playds-v2.0/DDS-PlayDS-v2.0.zip) |
 | [DDS USB Guard](KernelSU/DDS-USB-Guard/README.md) | KernelSU | RG DDS · KernelSU Next · USB 2.0 SDP | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-usb-guard-v1.0/DDS-USB-Guard-v1.0.zip) |
 | [DDS C2C USB Fix](KernelSU/DDS-C2C-USB-Fix/README.md) | KernelSU | RG DDS · KernelSU Next · 无 PD 的 USB-C 主机 | [v1.1 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-c2c-usb-fix-v1.1/DDS-C2C-USB-Fix-v1.1.zip) |
 | [DDS 3DS Boot](KernelSU/DDS-3DSBoot/README.md) | KernelSU | RG DDS V1.6.27 · KernelSU Next | [v1.0 ZIP](https://github.com/bestoko/RG-DDS-Modules/releases/download/dds-3dsboot-v1.0/DDS-3DSBoot-v1.0.zip) |
@@ -68,7 +71,7 @@
 
 ## DDS-Focus
 
-`io.github.bestoko.dds.focus` · [安装与使用说明](LSPosed\DDS-Focus/README.md)
+`io.github.bestoko.dds.focus` · [安装与使用说明](LSPosed/DDS-Focus/README.md)
 
 在下屏触摸并关闭安伯尼克快捷菜单后，方向键和确认键有时会操作游戏背后的桌面，甚至误开其他应用。DDS-Focus 会在两屏前台任务未变时，将手柄输入还给上屏游戏。
 
@@ -110,7 +113,7 @@
 
 ## DDS-PlayDS
 
-`dds_playds` · [v2.0](KernelSU\DDS-PlayDS/README.md)
+`dds_playds` · [v2.0](KernelSU/DDS-PlayDS/README.md)
 
 新增手柄声明，保留定位和摄像头声明，改善 Google Play 对 RG DDS 的兼容性判断。声明对所有应用生效，无法提供真实摄像头或 GPS。依赖这些硬件的应用仍可能无法运行。
 
@@ -174,7 +177,7 @@ Azahar Plus，3 倍内部分辨率。每组仅切换自定义纹理，点击图�
 
 **安装与使用说明**
 
-1. **安装下屏伴侣包**：下载对应游戏目录中的 `*.dsmod.zip`，在 Eden Duo 中导入并启用该伴侣包（如先前已安装同款原版伴侣包，请先移除或覆盖）。
+1. **安装下屏伴侣包**：仅提供文本增强配置的目录请跳至第 2 步。下载对应游戏目录中的 `*.dsmod.zip`，在 Eden Duo 中导入并启用该伴侣包（如先前已安装同款原版伴侣包，请先移除或覆盖）。
 2. **安装文本显示增强**：将对应游戏目录下的 `post_shaders/`、`post_presets/` 与 `config/custom/` 复制合并到设备的 `/sdcard/Android/data/dev.igawa6.edenduo/files/` 目录中。
 3. **手动配置（可选）**：若不想覆盖已有的单游戏 `.ini` 配置，只需复制 `post_shaders/` 和 `post_presets/`，然后在 Eden Duo 中长按对应游戏 → **独立设置 → 图形**，将缩放滤镜设为 **Bicubic**、抗锯齿设为 **无（None）**，并在后处理着色器中启用对应的 `DDS_TextSharpen_*` 预设。
 4. **参数微调**：可在 Eden Duo 的后处理着色器菜单中直接拖动滑块调节 `TextSharpness`、`StrokeContrast` / `StrokeBoldness`、`TextLift` 等参数；停用后处理着色器即可恢复原样。
