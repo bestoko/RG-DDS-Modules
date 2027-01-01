@@ -6,7 +6,7 @@
 
 | 游戏 | Title ID | 下载 ZIP |
 | --- | --- | --- |
-| 逆转裁判 123 成步堂精选集 | `0004000000108800` | [AA123-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/Azahar-3DS-Patches/Ace-Attorney/AA123-HD-Text.zip) · 91.7 MiB |
+| 逆转裁判 123 成步堂精选集 | `0004000000108800` | [AA123-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/Azahar-3DS-Patches/Ace-Attorney/AA123-HD-Text.zip) · 73.7 MiB · v1.1.0 |
 | 逆转裁判 4 | `00040000001B9E00` | [AA4-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/Azahar-3DS-Patches/Ace-Attorney/AA4-HD-Text.zip) · 2.8 MiB |
 | 逆转裁判 5 | `00040000000BAA00` | [AA5-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/Azahar-3DS-Patches/Ace-Attorney/AA5-HD-Text.zip) · 19.3 MiB |
 | 逆转裁判 6 | `0004000000166A00` | [AA6-HD-Text.zip](https://raw.githubusercontent.com/bestoko/RG-DDS-Modules/main/Azahar-3DS-Patches/Ace-Attorney/AA6-HD-Text.zip) · 23.6 MiB |
@@ -32,7 +32,11 @@ Azahar Plus，3 倍内部分辨率。每组仅切换自定义纹理，点击图�
 
 ## 覆盖范围
 
-**123 合集**共用一个压缩包，适配 3DS 中文汉化版。对白字库、主要菜单和部分人名重新绘制。人物资料、证物说明、选项等图片文字采用 3 倍放大和边缘增强，保留原文与换行。实机抽查了第一作第一话的菜单、对白和律师徽章说明，第二、三作尚未逐章验证。
+**123 合集 v1.1.0** 适配 3DS 中文汉化版，三作共用一个压缩包。新版重绘了下屏的证物和人物档案，包括 386 张名称图、493 张说明图以及 14 张标题与按钮贴图。保留原版头像、证物图和背景。文字由字形识别后重新排版，可能有个别错字。已在第一作第一话抽查律师徽章、解剖记录及绫里千寻的人物档案，尚未逐章核对。
+
+[查看人物档案实机原图](screenshots/AA123-profile.png)
+
+从旧版升级时，先退出游戏，备份对应的 Title ID 文件夹，再按上方步骤安装新版。
 
 补丁处理了对白、标点、人名、菜单、存档界面，以及人物资料和证物说明使用的字库。《5》《6》部分字形和按钮沿用原图放大，以保留字形和排版。已抽查菜单和剧情对白，尚未逐章核验。过场视频及背景中直接绘制的文字保留原样。
 
@@ -40,7 +44,7 @@ Azahar Plus，3 倍内部分辨率。每组仅切换自定义纹理，点击图�
 
 ## English
 
-The Trilogy ZIP covers the first three games in the Chinese 3DS compilation. Dialogue glyphs and selected UI labels were redrawn. Baked-in text, including evidence descriptions, was upscaled and sharpened. Device testing covered the opening case of the first game.
+The Trilogy ZIP covers the first three games in the Chinese 3DS compilation. Dialogue glyphs and selected UI labels were redrawn. Version 1.1.0 redraws the lower-screen profile and evidence labels, names and descriptions. Text recognition may introduce occasional errors. Device checks covered the first case of the first game. [View a profile screenshot](screenshots/AA123-profile.png).
 
 Download the ZIP for your game from the table above. These custom textures were tested with Chinese fan translations on RG DDS using Azahar Plus. They improve dialogue, punctuation, names, menus, save screens and fonts used for profiles and evidence. Character art and backgrounds stay unchanged. Testing covered selected scenes and menus. Other translation builds may use different texture hashes.
 
